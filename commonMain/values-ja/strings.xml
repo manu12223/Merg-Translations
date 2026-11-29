@@ -882,8 +882,8 @@
     <string name="timer_grace">リスポーン可能時間</string>
     <string name="timer_tiebreaker">タイブレーカー時間</string>
     <string name="timer_sudden_death">サドンデス</string>
-    <string name="timer_decided_in">決定時間：</string>
-    <string name="timer_decided_left">決定！残り %1$s</string>
+    <string name="timer_decided_in">決定までの残り時間：</string>
+    <string name="timer_decided_left">決定！残り %1$s人</string>
     <string name="trick_split_title">TRICK SPLIT！</string>
     <string name="trick_pop_split_title">POP SPLIT！</string>
     <string name="trick_ice_split_title">ICE SPLIT！</string>
