@@ -143,7 +143,7 @@
     <string name="adventure_hardcore">ハードコア</string>
     <string name="adventure_lives_4_gold">4：シーズンパスGoldの機能</string>
     <string name="adventure_lives_4_needs_gold">ライフ 4つ がシーズンパスGoldの機能です</string>
-    <string name="desc_adventure_lives">How many times the room can fail a stage and replay it before the adventure restarts. Fewer lives give more XP.\n\nHardcore: no lives. Whoever dies waits until the adventure restarts or the difficulty changes, and so does whoever joins after the first stage. When nobody is left alive the adventure restarts. Hardcore gives x2.00 XP and, online, x2.00 Voidstones.</string>
+    <string name="desc_adventure_lives">ステージで何回負けて、再度プレイできるよう設定です。ライフの数が少ないほど、獲得できる経験値は多くなります。\n\nハードコア：ライフなしモードでプレイします。ステージで負けた者は、アドベンチャーが再起動するか、難易度が変わるまで待つことになります。すべてのプレイヤーが負けた場合、アドベンチャーは再起動します。ハードコアでは、経験値が×2.00獲得でき、オンラインでボイドストーンが×2.00獲得できます。</string>
     <string name="room_max_split">スプリット ×%1$d</string>
     <string name="quick_merge">ブロブを即座にマージ</string>
     <string name="force_split_on_blob_size">ブロブのサイズで強制スプリット</string>
@@ -210,7 +210,7 @@
     <string name="leave_matchmaking">マッチメイキングを終了</string>
     <string name="searching_ellipsis">探しています…</string>
     <string name="competitive_entering">参加中…</string>
-    <string name="searching_competitive">Searching Competitive</string>
+    <string name="searching_competitive">ランクバトル試合の検索</string>
     <string name="x_searching_y_playing">%1$s試合がマッチング中 · %2$s試合が進行中</string>
     <string name="x_searching">%d試合がマッチング中</string>
     <string name="x_playing">%d試合が進行中</string>
@@ -882,8 +882,8 @@
     <string name="timer_grace">リスポーン可能時間</string>
     <string name="timer_tiebreaker">タイブレーカー時間</string>
     <string name="timer_sudden_death">サドンデス</string>
-    <string name="timer_decided_in">Decided in</string>
-    <string name="timer_decided_left">Decided, %1$s left</string>
+    <string name="timer_decided_in">決定時間：</string>
+    <string name="timer_decided_left">決定！残り %1$s</string>
     <string name="trick_split_title">TRICK SPLIT！</string>
     <string name="trick_pop_split_title">POP SPLIT！</string>
     <string name="trick_ice_split_title">ICE SPLIT！</string>
@@ -945,8 +945,8 @@
     <string name="clan_sys_donated">「%1$s」さんがクランへボイドストーンを%2$s枚寄付しました！</string>
     <string name="clan_sys_tier">「%1$s」さんがティア %2$s に到達しました！</string>
     <string name="clan_sys_mail">「%1$s」さんがクランメールを送りました</string>
-    <string name="clan_sys_owner_transfer_days">Clan ownership will be automatically transferred from %1$s to %2$s in %3$s days due to the current owner's inactivity.</string>
-    <string name="clan_sys_owner_transfer_day">Clan ownership will be automatically transferred from %1$s to %2$s in 1 day due to the current owner's inactivity.</string>
+    <string name="clan_sys_owner_transfer_days">クランオーナーシップは、現在のオーナーが非アクティブなため、%3$s日後に「%1$s」さんから「%2$s」さんへ自動で移転されます。</string>
+    <string name="clan_sys_owner_transfer_day">クランオーナーシップは、現在のオーナーが非アクティブなため、1日後に「%1$s」さんから「%2$s」さんへ自動で移転されます。</string>
     <string name="chat_message_hint">メッセージを書く…</string>
     <string name="chat_send_message">メッセージを送る</string>
     <string name="copy_name">名前をコピー</string>
@@ -1285,12 +1285,12 @@
     <string name="status_dnd">DND</string>
     <string name="status_invisible">隠し</string>
     <string name="status_picker_label">ステータス</string>
-    <string name="last_seen_picker_label">Last seen</string>
-    <string name="last_seen_date_time">Date &amp; time</string>
-    <string name="last_seen_date_only">Date only</string>
-    <string name="last_seen_save_failed">Failed to save the last seen setting</string>
+    <string name="last_seen_picker_label">最終接続表示</string>
+    <string name="last_seen_date_time">日付と時間</string>
+    <string name="last_seen_date_only">日付のみ</string>
+    <string name="last_seen_save_failed">最終接続表示の設定を変更できませんでした</string>
     <string name="name">名前</string>
-    <string name="no_blob_text">No Text</string>
+    <string name="no_blob_text">テキストなし</string>
     <string name="owner">オーナー</string>
     <string name="kick">KICK</string>
     <string name="ban">BAN</string>
