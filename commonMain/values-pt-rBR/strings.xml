@@ -1353,10 +1353,10 @@
     <string name="voidstones_more_needed">Colete mais %1$s</string>
     <string name="season_pass_stage_not_reached">Você ainda não está nesta fase.</string>
     <string name="not_enough_clan_bank_hint">Qualquer membro poderá doar voidstones para o cofre do clã a partir do perfil do clã.</string>
-    <string name="negative_balance_title">Balança negativo de voidstones</string>
-    <string name="negative_balance_your_balance">Sua balança</string>
+    <string name="negative_balance_title">Saldo negativo de voidstones</string>
+    <string name="negative_balance_your_balance">Seu saldo</string>
     <string name="negative_balance_to_zero">Colete %1$s para zerar</string>
-    <string name="negative_balance_body">As voidstones foram recolhidas da sua conta após um reembolso, uma correção ou uma penalidade, enquanto algumas já foram gastas. As voidstones ganhadas ou compradas vão para cá primeiro. Não é possível usar as voidstones até que a sua balança esteja zerada.</string>
+    <string name="negative_balance_body">As voidstones foram recolhidas da sua conta após um reembolso, uma correção ou uma penalidade, enquanto algumas já foram gastas. As voidstones ganhadas ou compradas vão para cá primeiro. Não é possível usar as voidstones até que o seu saldo esteja zerado.</string>
     <string name="negative_balance_warning">Um valor negativo considerável no saldo poderá resultar em limitações no jogo ou punições.</string>
     <string name="negative_balance_view_history">Ver histórico</string>
     <string name="contact_support_mistake">Acha que agimos por engano? Entre em contato com o suporte.</string>
@@ -1365,7 +1365,7 @@
     <string name="ban_window_body_permanent">Você não pode jogar online ou usar os recursos online.</string>
     <string name="ban_window_comp_body">Você não pode jogar partidas competitivas até que o tempo de banimento expire. Isso não se aplica aos demais modos de jogo.</string>
     <string name="ban_window_comp_body_permanent">Você não pode jogar partidas competitivas. Isso não se aplica aos demais modos de jogo.</string>
-    <string name="ban_window_until">Até</string>
+    <string name="ban_window_until">Até</string>2
     <string name="ban_window_time_left">Tempo restante</string>
     <string name="ban_window_permanent">Permanente</string>
     <string name="ban_window_reason">Motivo</string>
