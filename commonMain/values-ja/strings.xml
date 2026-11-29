@@ -824,7 +824,7 @@
     <string name="gamemode_multimerg">MULTIMERG</string>
     <string name="gamemode_domination">ドミネーション</string>
     <string name="description_domination">マップ上で最大のブロブとして1秒過ごすごとに、スコアに1秒が追加される。1位だった間に獲得した秒数は食われても差し引かれない。最も長く1位を保ったプレイヤーの勝ち！</string>
-    <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
+    <string name="description_domination_early_end">誰もリーダーを捕まえられなかったらラウンドの終了時間が早まる。</string>
     <string name="gamemode_trick_god">トリックゴッド</string>
     <string name="description_trick_god">ブロブを食ってTRICK SPLIT、POP SPLIT、ICE SPLITを得点する。より大きなコンボを狙うためにチェーンを作れ！最も高いスコアを保持しているプレイヤーの勝ち！</string>
     <string name="description_classic">小さなブロブを食って最大のブロブになる。自分より大きなプレイヤーに気をつけよう！</string>
@@ -1357,7 +1357,7 @@
     <string name="negative_balance_your_balance">現在の残高</string>
     <string name="negative_balance_to_zero">ゼロにするには%1$s枚が必要です</string>
     <string name="negative_balance_body">払い戻し、訂正、またはペナルティの適用により、アカウントからボイドストーンが引き落とされましたが、その一部は既に使用されていました。獲得または購入ボイドストーンは、まずこの分へ充当に充てられます。残高がゼロになるまでは、ボイドストーンでアイテムを購入できません。</string>
-    <string name="negative_balance_warning">A significant enough negative balance may result in in-game limitations or punishments.</string>
+    <string name="negative_balance_warning">著しく高いマイナス残高は、ゲーム内で制限やペナルティが課されることになります。</string>
     <string name="negative_balance_view_history">履歴を表示</string>
     <string name="contact_support_mistake">間違いだと思いますか？サポートへお問い合わせください。</string>
     <string name="ban_window_comp_title">ランクバトルからBAN済</string>
