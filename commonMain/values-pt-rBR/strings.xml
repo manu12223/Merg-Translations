@@ -883,7 +883,7 @@
     <string name="timer_tiebreaker">Desempate</string>
     <string name="timer_sudden_death">MORTE SÚBITA</string>
     <string name="timer_decided_in">Decidido em</string>
-    <string name="timer_decided_left">Decidido, %1$s restante(s)</string>
+    <string name="timer_decided_left">Decidido, %1$s restante</string>
     <string name="trick_split_title">TRICK SPLIT!</string>
     <string name="trick_pop_split_title">POP SPLIT!</string>
     <string name="trick_ice_split_title">ICE SPLIT!</string>
