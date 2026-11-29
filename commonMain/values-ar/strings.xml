@@ -1399,7 +1399,7 @@
     <string name="editing_message">تعديل الرسالة</string>
     <string name="samsung_compat_warning_body">تم اكتشاف إعدادات عرض غير صالحة. قد يتسبب هذا في مشاكل بأزرار التحكم داخل اللعبة واللمس المتعدد. هذه مشكلة معروفة في Samsung OneUI. لمحاولة حل المشكلة، جرّب هذه الخطوات بالترتيب:\n\n1. افتح Game Booster Plus ← أداء اللعبة ← اضبطه على "الأداء" أو 100%\n2. أزل التطبيق من مكتبة Game Launcher\n3. قلّل دقة الشاشة إذا كان جهازك يدعم ذلك (1440p ← 1080p)\n4. أعد تشغيل جهازك\n\nإذا استمرت المشكلة أو لم تكن تستخدم Samsung OneUI، يرجى إرسال تقرير عن المشكلة عبر سيرفر الديسكورد الخاص بنا أو بريد الدعم.</string>
     <string name="support">الدعم</string>
-    <string name="support_intro">..فيما يلي جميع طرق التواصل مع الدعم</string>
+    <string name="support_intro">فيما يلي جميع طرق التواصل مع الدعم..</string>
     <string name="copy">نسخ</string>
     <string name="open_link">فتح</string>
     <string name="whatsapp_note">دردشة فقط، بدون مكالمات أو رسائل نصية</string>
