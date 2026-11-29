@@ -143,7 +143,7 @@
     <string name="adventure_hardcore">Perito</string>
     <string name="adventure_lives_4_gold">4: Passe de Temporada Gold</string>
     <string name="adventure_lives_4_needs_gold">A função de 4 vidas requer o Passe de Temporada Gold</string>
-    <string name="desc_adventure_lives">Define quantas vezes se pode perder em uma fase e jogá-la novamente antes de reiniciar. Poucas vidas recompensarão mais XP.\n\nPerito: Sem vidas. O(A) jogador(a) que morrer deverá aguardar até o jogo recomeçar ou a dificuldade alterar e depois disso poderá voltar a jogar na primeira fase. Se não sobrar nenhum jogador vivo, voltará para o início da aventura. O modo Perito recompensará 1,50 de XP e 1,50 de voidstones no modo online.</string>
+    <string name="desc_adventure_lives">How many times the room can fail a stage and replay it before the adventure restarts. Fewer lives give more XP.\n\nHardcore: no lives. Whoever dies waits until the adventure restarts or the difficulty changes, and so does whoever joins after the first stage. When nobody is left alive the adventure restarts. Hardcore gives x2.00 XP and, online, x2.00 Voidstones.</string>
     <string name="room_max_split">Divisão em %1$dx</string>
     <string name="quick_merge">Juntar-se rapidamente</string>
     <string name="force_split_on_blob_size">Forçar divisão do blob</string>
@@ -210,6 +210,7 @@
     <string name="leave_matchmaking">SAIR DA FORMAÇÃO</string>
     <string name="searching_ellipsis">Procurando…</string>
     <string name="competitive_entering">Entrando…</string>
+    <string name="searching_competitive">Searching Competitive</string>
     <string name="x_searching_y_playing">%1$s procurando · %2$s em andamento</string>
     <string name="x_searching">%d procurando</string>
     <string name="x_playing">%d em andamento</string>
@@ -413,7 +414,7 @@
      <string name="season_pass_missed_cd">Recompensas Não-resgatadas</string>
      <string name="season_pass_missed_stage_free">Fase %1$d (Grátis)</string>
      <string name="season_pass_missed_stage_paid">Fase %1$d (Pago)</string>
-     <string name="season_pass_missed_total">Total perdidas</string>
+    <string name="season_pass_missed_total">Total perdidas</string>
      <string name="season_pass_rewards">Recompensas de fases</string>
      <string name="season_pass_lane_free">Normal</string>
      <string name="season_pass_lane_gold">Gold</string>
@@ -823,6 +824,7 @@
     <string name="gamemode_multimerg">MultiMerg</string>
     <string name="gamemode_domination">Dominação</string>
     <string name="description_domination">Cada segundo passado como o maior blob do mapa adiciona à sua pontuação; sua pontuação atual não será desfeita caso seja absorvido(a). Que estiver em 1º por mais tempo será o(a) vencedor(a)!</string>
+    <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
     <string name="gamemode_trick_god">Trick God</string>
     <string name="description_trick_god">Pontue com Trick, Pop e Ice Splits nos blobs; faça-os em sequência para combos maiores. Quem estiver com a maior pontuação do placar quando o tempo ganhar será o(a) vencedor(a)!</string>
     <string name="description_classic">Absorva blobs menores para crescer e torne-se o o maior blob do mapa. Cuidado com os jogadores que estiverem maiores do que você!</string>
@@ -880,6 +882,8 @@
     <string name="timer_grace">Tolerância</string>
     <string name="timer_tiebreaker">Desempate</string>
     <string name="timer_sudden_death">MORTE SÚBITA</string>
+    <string name="timer_decided_in">Decided in</string>
+    <string name="timer_decided_left">Decided, %1$s left</string>
     <string name="trick_split_title">TRICK SPLIT!</string>
     <string name="trick_pop_split_title">POP SPLIT!</string>
     <string name="trick_ice_split_title">ICE SPLIT!</string>
@@ -941,6 +945,8 @@
     <string name="clan_sys_donated">%1$s doou %2$s Voidstones para o clã!</string>
     <string name="clan_sys_tier">%1$s avançou para o Nível %2$s</string>
     <string name="clan_sys_mail">%1$s enviou uma mensagem destinada ao clã</string>
+    <string name="clan_sys_owner_transfer_days">Clan ownership will be automatically transferred from %1$s to %2$s in %3$s days due to the current owner's inactivity.</string>
+    <string name="clan_sys_owner_transfer_day">Clan ownership will be automatically transferred from %1$s to %2$s in 1 day due to the current owner's inactivity.</string>
     <string name="chat_message_hint">Digite uma mensagem…</string>
     <string name="chat_send_message">Enviar Mensagem</string>
     <string name="copy_name">Copiar Nome</string>
@@ -1279,6 +1285,10 @@
     <string name="status_dnd">Não perturbar</string>
     <string name="status_invisible">Invisível</string>
     <string name="status_picker_label">Status</string>
+    <string name="last_seen_picker_label">Last seen</string>
+    <string name="last_seen_date_time">Date &amp; time</string>
+    <string name="last_seen_date_only">Date only</string>
+    <string name="last_seen_save_failed">Failed to save the last seen setting</string>
     <string name="name">Nome</string>
     <string name="no_blob_text">No Text</string>
     <string name="owner">Dono(a)</string>
@@ -1347,6 +1357,7 @@
     <string name="negative_balance_your_balance">Sua balança</string>
     <string name="negative_balance_to_zero">Colete %1$s para zerar</string>
     <string name="negative_balance_body">As voidstones foram recolhidas da sua conta após um reembolso, uma correção ou uma penalidade, enquanto algumas já foram gastas. As voidstones ganhadas ou compradas vão para cá primeiro. Não é possível usar as voidstones até que a sua balança esteja zerada.</string>
+    <string name="negative_balance_warning">A significant enough negative balance may result in in-game limitations or punishments.</string>
     <string name="negative_balance_view_history">Ver histórico</string>
     <string name="contact_support_mistake">Acha que agimos por engano? Entre em contato com o suporte.</string>
     <string name="ban_window_comp_title">Banido(a) das competições</string>

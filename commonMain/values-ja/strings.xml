@@ -143,7 +143,7 @@
     <string name="adventure_hardcore">ハードコア</string>
     <string name="adventure_lives_4_gold">4：シーズンパスGoldの機能</string>
     <string name="adventure_lives_4_needs_gold">ライフ 4つ がシーズンパスGoldの機能です</string>
-    <string name="desc_adventure_lives">ステージで何回負けて、再度プレイできるよう設定です。ライフの数が少ないほど、獲得できる経験値は多くなります。\n\nハードコア：ライフなしモードでプレイします。ステージで負けた者は、アドベンチャーが再起動するか、難易度が変わるまで待つことになります。すべてのプレイヤーが負けた場合、アドベンチャーは再起動します。ハードコアでは、経験値が×1.50獲得でき、オンラインでボイドストーンが×1.50獲得できます。</string>
+    <string name="desc_adventure_lives">How many times the room can fail a stage and replay it before the adventure restarts. Fewer lives give more XP.\n\nHardcore: no lives. Whoever dies waits until the adventure restarts or the difficulty changes, and so does whoever joins after the first stage. When nobody is left alive the adventure restarts. Hardcore gives x2.00 XP and, online, x2.00 Voidstones.</string>
     <string name="room_max_split">スプリット ×%1$d</string>
     <string name="quick_merge">ブロブを即座にマージ</string>
     <string name="force_split_on_blob_size">ブロブのサイズで強制スプリット</string>
@@ -210,6 +210,7 @@
     <string name="leave_matchmaking">マッチメイキングを終了</string>
     <string name="searching_ellipsis">探しています…</string>
     <string name="competitive_entering">参加中…</string>
+    <string name="searching_competitive">Searching Competitive</string>
     <string name="x_searching_y_playing">%1$s試合がマッチング中 · %2$s試合が進行中</string>
     <string name="x_searching">%d試合がマッチング中</string>
     <string name="x_playing">%d試合が進行中</string>
@@ -823,6 +824,7 @@
     <string name="gamemode_multimerg">MULTIMERG</string>
     <string name="gamemode_domination">ドミネーション</string>
     <string name="description_domination">マップ上で最大のブロブとして1秒過ごすごとに、スコアに1秒が追加される。1位だった間に獲得した秒数は食われても差し引かれない。最も長く1位を保ったプレイヤーの勝ち！</string>
+    <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
     <string name="gamemode_trick_god">トリックゴッド</string>
     <string name="description_trick_god">ブロブを食ってTRICK SPLIT、POP SPLIT、ICE SPLITを得点する。より大きなコンボを狙うためにチェーンを作れ！最も高いスコアを保持しているプレイヤーの勝ち！</string>
     <string name="description_classic">小さなブロブを食って最大のブロブになる。自分より大きなプレイヤーに気をつけよう！</string>
@@ -880,6 +882,8 @@
     <string name="timer_grace">リスポーン可能時間</string>
     <string name="timer_tiebreaker">タイブレーカー時間</string>
     <string name="timer_sudden_death">サドンデス</string>
+    <string name="timer_decided_in">Decided in</string>
+    <string name="timer_decided_left">Decided, %1$s left</string>
     <string name="trick_split_title">TRICK SPLIT！</string>
     <string name="trick_pop_split_title">POP SPLIT！</string>
     <string name="trick_ice_split_title">ICE SPLIT！</string>
@@ -941,6 +945,8 @@
     <string name="clan_sys_donated">「%1$s」さんがクランへボイドストーンを%2$s枚寄付しました！</string>
     <string name="clan_sys_tier">「%1$s」さんがティア %2$s に到達しました！</string>
     <string name="clan_sys_mail">「%1$s」さんがクランメールを送りました</string>
+    <string name="clan_sys_owner_transfer_days">Clan ownership will be automatically transferred from %1$s to %2$s in %3$s days due to the current owner's inactivity.</string>
+    <string name="clan_sys_owner_transfer_day">Clan ownership will be automatically transferred from %1$s to %2$s in 1 day due to the current owner's inactivity.</string>
     <string name="chat_message_hint">メッセージを書く…</string>
     <string name="chat_send_message">メッセージを送る</string>
     <string name="copy_name">名前をコピー</string>
@@ -1279,6 +1285,10 @@
     <string name="status_dnd">DND</string>
     <string name="status_invisible">隠し</string>
     <string name="status_picker_label">ステータス</string>
+    <string name="last_seen_picker_label">Last seen</string>
+    <string name="last_seen_date_time">Date &amp; time</string>
+    <string name="last_seen_date_only">Date only</string>
+    <string name="last_seen_save_failed">Failed to save the last seen setting</string>
     <string name="name">名前</string>
     <string name="no_blob_text">No Text</string>
     <string name="owner">オーナー</string>
@@ -1347,6 +1357,7 @@
     <string name="negative_balance_your_balance">現在の残高</string>
     <string name="negative_balance_to_zero">ゼロにするには%1$s枚が必要です</string>
     <string name="negative_balance_body">払い戻し、訂正、またはペナルティの適用により、アカウントからボイドストーンが引き落とされましたが、その一部は既に使用されていました。獲得または購入ボイドストーンは、まずこの分へ充当に充てられます。残高がゼロになるまでは、ボイドストーンでアイテムを購入できません。</string>
+    <string name="negative_balance_warning">A significant enough negative balance may result in in-game limitations or punishments.</string>
     <string name="negative_balance_view_history">履歴を表示</string>
     <string name="contact_support_mistake">間違いだと思いますか？サポートへお問い合わせください。</string>
     <string name="ban_window_comp_title">ランクバトルからBAN済</string>
