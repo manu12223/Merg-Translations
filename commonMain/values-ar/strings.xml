@@ -7,19 +7,19 @@
     <string name="lan">متعدد</string>
     <string name="online_multiplayer">متعدد الاعبين اونلاين</string>
     <string name="options">الأعدادات</string>
-    <string name="discord" translatable="false"> ديسكورد </string>
+    <string name="discord" translatable="false">ديسكورد</string>
 
     <!-- Support menu !-->
     <string name="email" translatable="false">redpixels.studio21@gmail.com</string>
-    <string name="email_copy"> نسخ البريدالاكتروني</string>
+    <string name="email_copy">نسخ البريدالاكتروني</string>
     <string name="email_support">عنوان البريد مخصص للدعم الفني:</string>
     <string name="developer">فريق التطوير:</string>
     <string name="code_contribution">صفحة المساهمات:</string>
     <string name="skins">بشرة الدائرة:</string>
     <string name="graphics_icons">عناصر رسومية وايقونات:</string>
     <string name="sound_effects_credit">المؤثرات الصوتية:</string>
-    <string name="translations"> ترجمة:</string>
-    <string name="fonts"> خطوط:</string>
+    <string name="translations">ترجمة:</string>
+    <string name="fonts">خطوط:</string>
 
     <!-- Options menu !-->
     <string name="language">اللغه</string>
@@ -67,11 +67,12 @@
     <string name="control_keyboard">لوحة تحكم بمفاتيح</string>
     <string name="button_layout">تصميم الأزرار</string>
     <string name="customize">تخصيص</string>
-    <string name="opacity"> درجة العتامة</string>
+    <string name="translations">ترجمة:</string>
+    <string name="fonts">خطوط:</string>
     <string name="leaderboard_size">حجم لوحة الصدارة</string>
     <string name="sound_effects">المؤثرات الصوتية</string>
     <string name="sound_volume">درجة ارتفاع او انخفاض الصوت </string>
-    <string name="show_grid"> اضهار خطوط شبكة</string>
+    <string name="show_grid">اضهار خطوط شبكة</string>
     <string name="show_grid_coordinates">إظهار إحداثيات الشبكة</string>
     <string name="show_coordinate_tint">تلوين الإحداثيات</string>
     <string name="custom_background_image">خلفية مخصصة</string>
