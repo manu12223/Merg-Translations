@@ -11,12 +11,12 @@
 
     <!-- Support menu !-->
     <string name="email" translatable="false">redpixels.studio21@gmail.com</string>
-    <string name="email_copy">نسخ البريدالاكتروني</string>
-    <string name="email_support">عنوان البريد مخصص للدعم الفني:</string>
-    <string name="developer">فريق التطوير:</string>
-    <string name="code_contribution">صفحة المساهمات:</string>
-    <string name="skins">بشرة الدائرة:</string>
-    <string name="graphics_icons">عناصر رسومية وايقونات:</string>
+    <string name="email_copy">نسخ البريد</string>
+    <string name="email_support">بريد الدعم:</string>
+    <string name="developer">المطور:</string>
+    <string name="code_contribution">مساهمات الكود:</string>
+    <string name="skins">الجلود:</string>
+    <string name="graphics_icons">الرسوم/الايقونات:</string>
     <string name="sound_effects_credit">المؤثرات الصوتية:</string>
     <string name="translations">ترجمة:</string>
     <string name="fonts">خطوط:</string>
