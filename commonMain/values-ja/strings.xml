@@ -998,8 +998,8 @@
     <string name="stage_clear">ステージ %s クリア！</string>
     <string name="stage_failed">ステージ %s 失敗！</string>
     <string name="restarting_adventure">アドベンチャーが再起動中…</string>
-    <string name="adventure_lives_left">残りライフ %s</string>
-    <string name="adventure_one_life_left">残りライフ 1</string>
+    <string name="adventure_lives_left">残りライフ %sつ</string>
+    <string name="adventure_one_life_left">残りライフ 1つ</string>
     <string name="hardcore_out_notice">ハードコア：アドベンチャーが再起動するか難易度が変わるまでお待ちください</string>
     <string name="server_in_maintenance">サーバーはメンテナンス中です</string>
     <string name="server_reboot">サーバー再起動</string>
