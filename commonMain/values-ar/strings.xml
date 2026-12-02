@@ -1,25 +1,25 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name" translatable="false">ميرج</string>
+    <string name="app_name" translatable="false">Merg</string>
 
     <!-- Main menu !-->
     <string name="singleplayer">لاعب فردي</string>
     <string name="lan_multiplayer"> متعدد الاعبين </string>
-    <string name="lan">متعدد </string>
-    <string name="online_multiplayer"> متعدد الاعبين اونلاين </string>
+    <string name="lan">متعدد</string>
+    <string name="online_multiplayer">متعدد الاعبين اونلاين</string>
     <string name="options">الأعدادات</string>
     <string name="discord" translatable="false"> ديسكورد </string>
 
     <!-- Support menu !-->
-    <string name="email" translatable="false">البريد الاكتروني</string> 
-    <string name="email_copy"> نسخ البريدالاكتروني </string>
-    <string name="email_support"> عنوان البريد مخصص للدعم الفني</string>
-    <string name="developer"> فريق التطوير </string>
-    <string name="code_contribution">صفحة المساهمات</string>
-    <string name="skins"> بشرة الدائرة </string>
-    <string name="graphics_icons"> عناصر رسومية وايقونات </string>
+    <string name="email" translatable="false">redpixels.studio21@gmail.com</string>
+    <string name="email_copy"> نسخ البريدالاكتروني</string>
+    <string name="email_support">عنوان البريد مخصص للدعم الفني:</string>
+    <string name="developer">فريق التطوير:</string>
+    <string name="code_contribution">صفحة المساهمات:</string>
+    <string name="skins">بشرة الدائرة:</string>
+    <string name="graphics_icons">عناصر رسومية وايقونات:</string>
     <string name="sound_effects_credit">المؤثرات الصوتية:</string>
-    <string name="translations"> ترجمة </string>
-    <string name="fonts"> خطوط </string>
+    <string name="translations"> ترجمة:</string>
+    <string name="fonts"> خطوط:</string>
 
     <!-- Options menu !-->
     <string name="language">اللغه</string>
@@ -91,7 +91,7 @@
     <string name="name_position_above">فوق</string>
     <string name="name_position_center">وسط</string>
     <string name="name_position_below">أسفل</string>
-    <string name="name_scale"> مقياس حجم </string>
+    <string name="name_scale">مقياس حجم </string>
     <string name="auto_spectate_killer">اظهار القاتل تلقائيا</string>
     <string name="cycle_progressbar">نص شريط تقدم المستوى XP</string>
     <string name="verbose_in_game_ui">تفاصيل واجهة اللعبة</string>
@@ -133,7 +133,7 @@
 
     <!-- Multiplayer -->
     <string name="play_online">لعب أونلاين</string>
-    <string name="switch_server"> تغيير الخادم / تبديل السيرفر</string>
+    <string name="switch_server">تغيير الخادم / تبديل السيرفر</string>
     <string name="x_players">لاعبين</string>
     <string name="x_player">لاعب</string>
     <string name="x_online">متصل بشبكة</string>
@@ -1124,7 +1124,7 @@
     <string name="room_private">غرفة خاصة</string>
     <string name="room_hidden">غرفة مخفي</string>
     <string name="hidden_rooms_one">غرفة واحدة مخفية</string>
-    <string name="hidden_rooms">غرف مخفية</string>
+    <string name="hidden_rooms">%1$d غرف مخفية</string>
     <string name="map">خريطة العبة</string>
     <string name="size">مقاس او حجم </string>
     <string name="shots">الإطلاقات</string>
@@ -1169,8 +1169,8 @@
     <string name="decline">مرفوض</string>
     <string name="banned">حضر</string>
     <string name="muted">كتم من الدردشة</string>
-    <string name="banned_until">محظور حتى</string>
-    <string name="muted_until">حظر الدردشة حتى </string>
+    <string name="banned_until">محظور حتى %s</string>
+    <string name="muted_until">حظر الدردشة حتى %s</string>
     <string name="server_shutting_down">السيرفر قيد الإيقاف</string>
     <string name="server_rebooting">السيرفر يعيد التشغيل. يرجى المحاولة بعد قليل.</string>
     <string name="server_maintenance">السيرفر يخضع للصيانة. يرجى المحاولة لاحقاً.</string>
