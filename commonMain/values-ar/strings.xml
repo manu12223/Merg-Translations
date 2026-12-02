@@ -12,15 +12,15 @@
     <!-- Support menu !-->
     <string name="email" translatable="false">redpixels.studio21@gmail.com</string>
     <string name="email_copy">نسخ البريدالاكتروني</string>
-    <string name="email_support">عنوان البريد مخصص للدعم الفني:</string>
-    <string name="developer">فريق التطوير:</string>
-    <string name="code_contribution">صفحة المساهمات:</string>
-    <string name="skins">بشرة الدائرة:</string>
-    <string name="credits_design">:التصميم</string>
-    <string name="sound_effects_credit">المؤثرات الصوتية:</string>
+    <string name="email_support">: عنوان البريد مخصص للدعم الفني</string>
+    <string name="developer">: فريق التطوير</string>
+    <string name="code_contribution">: صفحة المساهمات</string>
+    <string name="skins">: بشرة الدائرة</string>
+    <string name="credits_design">: التصميم</string>
+    <string name="sound_effects_credit">: المؤثرات الصوتية</string>
     <string name="suggestions_ideas">:الاقتراحات / الأفكار</string>
-    <string name="translations">ترجمة:</string>
-    <string name="fonts">خطوط:</string>
+    <string name="translations">: ترجمة</string>
+    <string name="fonts">: خطوط</string>
 
     <!-- Options menu !-->
     <string name="language">اللغه</string>
@@ -161,10 +161,10 @@
     <!-- Multiplayer -->
     <string name="play_online">لعب أونلاين</string>
     <string name="switch_server">تغيير الخادم / تبديل السيرفر</string>
-    <string name="x_players">لاعبين</string>
-    <string name="x_player">لاعب</string>
-    <string name="x_online">متصل بشبكة</string>
-    <string name="x_requests">طلبات</string>
+    <string name="x_players">%s لاعبين</string>
+    <string name="x_player">%s لاعب</string>
+    <string name="x_online">%s متصل بشبكة</string>
+    <string name="x_requests">%s طلبات</string>
     <string name="private_room">غرفةخاصة</string>
     <string name="private_rooms">غرف خاصة</string>
     <string name="connected">نشط</string>
@@ -1339,7 +1339,7 @@
     <string name="invalid_name">اسم غير صالح!</string>
     <string name="content_blocked">النص يحتوي على محتوى محظور</string>
     <string name="connecting">الاتصال%s</string>
-    <string name="error">حدث خطأ ما </string>
+    <string name="error">حدث خطأ ما</string>
     <string name="error_with_string">خطأ: %s</string>
     <string name="copied_to_clipboard">تم نسخها إلى الحافظة.</string>
     <string name="invalid_request">الطلب غير صالح أو يفتقد إلى الحقول المطلوبة</string>
