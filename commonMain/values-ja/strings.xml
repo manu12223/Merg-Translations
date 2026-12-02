@@ -769,15 +769,15 @@
     <string name="stat_items_used">アイテム投擲数：</string>
     <string name="stat_voidstones_gifted">贈与数：</string>
     <string name="stat_opponents_exploded">ホールで相手への攻撃回数：</string>
-    <string name="stat_trick_splits">TRICK SPLIT得点数：</string>
+    <string name="stat_trick_splits">TRICK SPLIT得点回数：</string>
     <string name="stat_trick_split_points">TRICK SPLITポイント：</string>
     <string name="stat_pop_splits">POP SPLIT得点回数：</string>
     <string name="stat_pop_split_points">POP SPLITポイント：</string>
-    <string name="stat_ice_splits">ICE SPLIT得点数：</string>
+    <string name="stat_ice_splits">ICE SPLIT得点回数：</string>
     <string name="stat_ice_split_points">ICE SPLITポイント：</string>
     <string name="stat_tricks_total">トリック得点合計：</string>
     <string name="stat_trick_points_total">トリックポイント合計：</string>
-    <string name="stat_trick_god_high_score">トリックゴッドの最高得点：</string>
+    <string name="stat_trick_god_high_score">トリックゴッドで最高得点：</string>
     <string name="stat_best_trick_combo">最高トリックコンボ：</string>
 
     <!-- Mail !-->
