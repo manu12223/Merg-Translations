@@ -193,12 +193,11 @@
     <string name="remove_friend_title">حذف صديق </string>
     <string name="remove_friend_message">هل أنت متأكد أنك تريد إزالة "%1$s" (الهوية: %2$d) من قائمة أصدقائك؟</string>
     <string name="cancel_request_title">الغاء الطلب</string>
-    <string name="cancel_request_message">هل أنت متأكد أنك تريد إلغاء طلب الصداقة المرسل إلى "%1$s" (الهوية: %2$d)؟</string
-                                                                                                                
-    <string name="friend_request_error_self">لا يمكنك مصادقة نفسك</string>
-    <string name="friend_request_error_already_sent">تم ارسال طلب صداقة</string>
-    <string name="friend_request_error_already_friends">انتم اصدقاء بالفعل</string>
-    <string name="friend_request_error_list_full">بلغت قائمة الاصدقاء الحد الاقصى ولا تقبل اصدقاء جدد </string>
+    <string name="cancel_request_message">هل أنت متأكد أنك تريد إلغاء طلب الصداقة المرسل إلى "%1$s" (الهوية: %2$d)؟</string>
+    <string name="friend_request_error_self">لا يمكنك إرسال طلب صداقة الى نفسك</string>
+    <string name="friend_request_error_already_sent">تم ارسال طلب الصداقة بالفعل</string>
+    <string name="friend_request_error_already_friends">اصدقاء بالفعل</string>
+    <string name="friend_request_error_list_full">قائمة الاصدقاء ممتلئة</string>
 
     <!-- Competitive (ranked 1v1) -->
     <string name="competitive">تنافسي</string>
