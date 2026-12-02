@@ -119,6 +119,7 @@
     <string name="game_mode"> وضع العاب </string>
     <string name="select_mode">نمط الاختيار</string>
     <string name="minimum_players"> اقل عدد من لاعبين / الحدالادنى للاعبين </string></string>
+    <string name="maximum_players">الحد الاقصى من اللاعبين</string>
     <string name="decrease_time">تقليل الوقت</string>
     <string name="increase_time">زيادة الوقت</string>
     <string name="grace_period">فترة سماح</string>
