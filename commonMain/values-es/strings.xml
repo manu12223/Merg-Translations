@@ -143,7 +143,7 @@
     <string name="adventure_hardcore">Hardcore</string>
     <string name="adventure_lives_4_gold">4: Season Pass Gold</string>
     <string name="adventure_lives_4_needs_gold">4 lives needs Season Pass Gold</string>
-    <string name="desc_adventure_lives">How many times the room can fail a stage and replay it before the adventure restarts. Fewer lives give more XP.\n\nHardcore: no lives. Whoever dies waits until the adventure restarts or the difficulty changes, and so does whoever joins after the first stage. When nobody is left alive the adventure restarts. Hardcore gives x1.50 XP and, online, x1.50 Voidstones.</string>
+    <string name="desc_adventure_lives">How many times the room can fail a stage and replay it before the adventure restarts. Fewer lives give more XP.\n\nHardcore: no lives. Whoever dies waits until the adventure restarts or the difficulty changes, and so does whoever joins after the first stage. When nobody is left alive the adventure restarts. Hardcore gives x2.00 XP and, online, x2.00 Voidstones.</string>
     <string name="room_max_split">%1$dx Split</string>
     <string name="quick_merge">Fusión Rápida</string>
     <string name="force_split_on_blob_size">Split forzado según el tamaño del blob</string>
@@ -210,6 +210,7 @@
     <string name="leave_matchmaking">CANCELAR BÚSQUEDA</string>
     <string name="searching_ellipsis">Buscando…</string>
     <string name="competitive_entering">Entrando…</string>
+    <string name="searching_competitive">Searching Competitive</string>
     <string name="x_searching_y_playing">%1$s Buscando · %2$s jugando</string>
     <string name="x_searching">%d Buscando…</string>
     <string name="x_playing">%d jugando</string>
@@ -823,6 +824,7 @@
     <string name="gamemode_multimerg">MultiMerg</string>
     <string name="gamemode_domination">Dominio</string>
     <string name="description_domination">Every second you spend as the biggest blob adds to your score, and getting eaten never takes it away. The most time at #1 wins!</string>
+    <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
     <string name="gamemode_trick_god">Trick God</string>
     <string name="description_trick_god">Score points with Trick, Pop and Ice Splits on other blobs, and chain them for bigger combos. The most points when time runs out wins!</string>
     <string name="description_classic">Eat smaller blobs to grow and become the biggest on the map. Watch out for anyone bigger than you!</string>
@@ -880,6 +882,8 @@
     <string name="timer_grace">Extra</string>
     <string name="timer_tiebreaker">Desempate</string>
     <string name="timer_sudden_death">MUERTE SÚBITA</string>
+    <string name="timer_decided_in">Decided in</string>
+    <string name="timer_decided_left">Decided, %1$s left</string>
     <string name="trick_split_title">TRICK SPLIT!</string>
     <string name="trick_pop_split_title">POP SPLIT!</string>
     <string name="trick_ice_split_title">ICE SPLIT!</string>
@@ -941,6 +945,8 @@
     <string name="clan_sys_donated">%1$s regaló %2$s Voidstones al Clan!</string>
     <string name="clan_sys_tier">%1$s ha alcanzado el Nivel %2$s!</string>
     <string name="clan_sys_mail">%1$s sent a Clan Mail</string>
+    <string name="clan_sys_owner_transfer_days">Clan ownership will be automatically transferred from %1$s to %2$s in %3$s days due to the current owner's inactivity.</string>
+    <string name="clan_sys_owner_transfer_day">Clan ownership will be automatically transferred from %1$s to %2$s in 1 day due to the current owner's inactivity.</string>
     <string name="chat_message_hint">Escribe un Mensaje…</string>
     <string name="chat_send_message">Enviar Mensaje</string>
     <string name="copy_name">Copiar Nombre</string>
@@ -1279,6 +1285,10 @@
     <string name="status_dnd">No molestar</string>
     <string name="status_invisible">Invisible</string>
     <string name="status_picker_label">Estado</string>
+    <string name="last_seen_picker_label">Last seen</string>
+    <string name="last_seen_date_time">Date &amp; time</string>
+    <string name="last_seen_date_only">Date only</string>
+    <string name="last_seen_save_failed">Failed to save the last seen setting</string>
     <string name="name">Nombre</string>
     <string name="no_blob_text">No Text</string>
     <string name="owner">Creador(a)</string>
@@ -1347,6 +1357,7 @@
     <string name="negative_balance_your_balance">Your balance</string>
     <string name="negative_balance_to_zero">%1$s needed to reach zero</string>
     <string name="negative_balance_body">Voidstones were taken back from your account after a refund, a correction or a penalty, and some had already been spent. Voidstones you earn or buy go towards this first. You can't spend voidstones until your balance is back at zero.</string>
+    <string name="negative_balance_warning">A significant enough negative balance may result in in-game limitations or punishments.</string>
     <string name="negative_balance_view_history">View history</string>
     <string name="contact_support_mistake">Think this is a mistake? Contact support.</string>
     <string name="ban_window_comp_title">Banned from Competitive</string>
