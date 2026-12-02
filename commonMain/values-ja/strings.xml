@@ -733,7 +733,7 @@
     <string name="leaderboard_load_error">リーダーボードが読み込めませんでした</string>
 
     <!-- Statistics !-->
-    <string name="all">すべて</string>
+    <string name="all">全</string>
     <string name="stat_highest_size">最高サイズ：</string>
     <string name="stat_size_gained">サイズ獲得合計：</string>
     <string name="stat_size_lost">サイズ減少合計：</string>
@@ -768,7 +768,7 @@
     <string name="stat_rewarded_ads_watched">視聴リワード広告数:</string>
     <string name="stat_items_used">アイテム投擲数：</string>
     <string name="stat_voidstones_gifted">贈与数：</string>
-    <string name="stat_opponents_exploded">ホールで攻撃相手数：</string>
+    <string name="stat_opponents_exploded">ホールで相手への攻撃回数：</string>
     <string name="stat_trick_splits">TRICK SPLIT得点数：</string>
     <string name="stat_trick_split_points">TRICK SPLITポイント：</string>
     <string name="stat_pop_splits">POP SPLIT得点数：</string>
