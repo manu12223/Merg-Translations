@@ -13,14 +13,14 @@
     <string name="email" translatable="false">redpixels.studio21@gmail.com</string>
     <string name="email_copy">نسخ البريد</string>
     <string name="email_support">:بريد الدعم</string>
-    <string name="developer">:المطور</string>
-    <string name="code_contribution">:مساهمات الكود</string>
-    <string name="skins">:الجلود</string>
-    <string name="credits_design">:التصميم</string>
-    <string name="sound_effects_credit">:المؤثرات الصوتية</string>
-    <string name="suggestions_ideas">:الاقتراحات / الأفكار</string>
+    <string name="developer">المطور:</string>
+    <string name="code_contribution">مساهمات الكود:</string>
+    <string name="skins">الجلود:</string>
+    <string name="credits_design">التصميم:</string>
+    <string name="sound_effects_credit">المؤثرات الصوتية:</string>
+    <string name="suggestions_ideas">الاقتراحات / الأفكار:</string>
     <string name="translations">:المترجمون</string>
-    <string name="fonts">:الخطوط</string>
+    <string name="fonts">الخطوط:</string>
 
     <!-- Options menu !-->
     <string name="language">اللغة</string>
