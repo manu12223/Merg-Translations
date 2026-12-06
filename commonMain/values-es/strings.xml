@@ -91,6 +91,7 @@
     <string name="zoom_lens_size">Tamaño del Visor de Zoom</string>
     <string name="direction_arrow">Flecha de Dirección</string>
     <string name="border_above_entities">Borde por Encima de las Entidades</string>
+    <string name="item_effect_rings">Item Effects on Blobs</string>
     <string name="map_border_visible">Borde del Mapa</string>
     <string name="star_background_enabled">Estrellas</string>
     <string name="star_color_white">Blancas</string>
@@ -111,6 +112,7 @@
     <string name="cycle_progressbar">Alt. Automát. Texto de la Barra EXP</string>
     <string name="verbose_in_game_ui">Indicadores de Juego</string>
     <string name="announce_tricks">Announce Tricks</string>
+    <string name="announce_clutches">Announce Clutches</string>
     <string name="jitter_buffer">Estabilizador de Red</string>
     <string name="extrapolation">Extrapolación</string>
     <string name="no_interpolation">Sin interpolación</string>
@@ -206,6 +208,7 @@
     <string name="rating_label">Clasificación</string>
     <string name="glicko_label">Glicko</string>
     <string name="unrated">sin clasificar</string>
+    <string name="true_rank">True Rank:</string>
     <string name="find_opponent">ENCONTRAR OPONENTE</string>
     <string name="leave_matchmaking">CANCELAR BÚSQUEDA</string>
     <string name="searching_ellipsis">Buscando…</string>
@@ -391,6 +394,10 @@
      <string name="season_pass_resets_in_dh">Reinicio en %1$dd %2$dh</string>
      <string name="season_pass_resets_in_hm">Reinicio en %1$dh %2$dm</string>
      <string name="season_pass_resets_in_m">Reinicio en %1$dm</string>
+     <string name="season_ends_now">Ends now</string>
+     <string name="season_ends_in_dh">Ends in %1$dd %2$dh</string>
+     <string name="season_ends_in_hm">Ends in %1$dh %2$dm</string>
+     <string name="season_ends_in_m">Ends in %1$dm</string>
 
      <string name="season_pass_history_title">HISTORIAL DEL PASE DE TEMPORADA</string>
      <string name="season_pass_history_cd">Historial</string>
@@ -889,6 +896,28 @@
     <string name="trick_ice_split_title">ICE SPLIT!</string>
     <string name="trick_assist_title">ASISTENCIA TRICK SPLIT!</string>
     <string name="trick_combo">Combo ×%1$d · %2$s×</string>
+    <string name="clutch_title_1">CLUTCH!</string>
+    <string name="clutch_title_2">DOUBLE CLUTCH!</string>
+    <string name="clutch_title_3">TRIPLE CLUTCH!</string>
+    <string name="clutch_title_4">QUADRA CLUTCH!</string>
+    <string name="clutch_title_5">PENTA CLUTCH!</string>
+    <string name="clutch_title_6">HEXA CLUTCH!</string>
+    <string name="clutch_title_7">HEPTA CLUTCH!</string>
+    <string name="clutch_title_8">OCTA CLUTCH!</string>
+    <string name="clutch_title_9">NONA CLUTCH!</string>
+    <string name="clutch_title_10">DECA CLUTCH!</string>
+    <string name="clutch_title_11">HENDECA CLUTCH!</string>
+    <string name="clutch_title_12">DODECA CLUTCH!</string>
+    <string name="clutch_title_13">TRIDECA CLUTCH!</string>
+    <string name="clutch_title_14">TETRADECA CLUTCH!</string>
+    <string name="clutch_title_15">PENTADECA CLUTCH!</string>
+    <string name="clutch_title_16">HEXADECA CLUTCH!</string>
+    <string name="clutch_title_17">HEPTADECA CLUTCH!</string>
+    <string name="clutch_title_18">OCTADECA CLUTCH!</string>
+    <string name="clutch_title_19">NONADECA CLUTCH!</string>
+    <string name="clutch_title_20">ICOSA CLUTCH!</string>
+    <string name="clutch_title_n">%1$s× CLUTCH!</string>
+    <string name="clutch_with_xp">%1$s +%2$s XP</string>
     <string name="timer_winner">Ganador</string>
 
     <!-- Teams !-->
@@ -933,6 +962,10 @@
     <string name="chat">Chat</string>
     <string name="emotes">Emotes</string>
     <string name="room_commands">Escribe !help para ver la lista de comandos disponibles</string>
+    <string name="copy_settings_done">This room's settings were copied. You can see them in Create Private Game.</string>
+    <string name="copy_settings_done_chat">This chat room's settings were copied. You can see them in Create Chat Room.</string>
+    <string name="copy_settings_invalid_ignored">Some invalid settings were ignored.</string>
+    <string name="copy_settings_gold_ignored">Some Season Pass Gold only settings were ignored.</string>
     <string name="chat_close">Cerrar Chat</string>
     <string name="chat_channel_public">PÚBLICO</string>
     <string name="clan_sys_joined">%1$s se ha unido al Clan!</string>
@@ -959,7 +992,6 @@
     <string name="reply">Responder</string>
     <string name="replying_to">Responder a %s</string>
     <string name="chat_reply_hint">Escribe una respuesta…</string>
-    <string name="chat_clear_input">Limpiar</string>
     <string name="chat_not_connected">Not connected to the server. Your message was not sent.</string>
     <string name="chat_not_delivered">Your message didn't go through. It is back in the chat box.</string>
     <string name="chat_settings_title">Ajustes de Chat</string>
@@ -985,8 +1017,10 @@
     <string name="chat_styled_names_desc">Muestra los apodos con el color y fuente elegidos por cada jugador. Si está desactivado, los apodos aparecen en blanco y sin fuente.</string>
     <string name="chat_text_size">Tamaño del Texto</string>
     <string name="chat_text_size_desc">El tamaño del texto de los mensajes del chat.</string>
-    <string name="chat_expanded">Chat Expandido</string>
-    <string name="chat_expanded_desc">Aumenta el tamaño de la ventana del chat para mostrar más mensajes. También puedes expandirlo con la flecha que aparece debajo.</string>
+    <string name="chat_height">Chat Height</string>
+    <string name="chat_height_desc">How tall the chat window is, compared to its default height. A taller window fits more messages. The arrow button under the chat makes it taller, or brings it back to the default height.</string>
+    <string name="chat_width">Chat Width</string>
+    <string name="chat_width_desc">How wide the chat window is, compared to its default width. The text and buttons keep their size, so a wider window fits more words on each line.</string>
     <string name="chat_bubbles_above_blobs">Chat Bubbles Above Blobs</string>
     <string name="chat_bubbles_above_blobs_desc">Room messages also appear for a few seconds in a bubble above the sender's biggest blob.</string>
     <string name="chat_no_hud">Ocultar HUD detrás del chat</string>
@@ -1369,6 +1403,7 @@
     <string name="ban_window_time_left">Time left</string>
     <string name="ban_window_permanent">Permanent</string>
     <string name="ban_window_reason">Reason</string>
+    <string name="ban_window_ban_id">Ban ID: %1$s</string>
     <string name="ok">OK</string>
     <string name="unlock_skin">Desbloquear Skin</string>
     <string name="database_write_fail">Ups, hubo un error al escribir la Base de Datos.</string>
@@ -1613,6 +1648,7 @@
     <string name="daily_reward_title">Recompensa diaria</string>
     <string name="transaction_clan_tier_daily">Recompensa diaria del nivel de clan %1$s</string>
     <string name="transaction_clan_mail_sent">Sent Clan Mail</string>
+    <string name="transaction_clan_donation">Clan Donation</string>
     <string name="daily_reward_streak_title">Racha de %1$d días</string>
     <string name="daily_reward_reward">Recompensa:</string>
     <string name="daily_reward_xp_multiplier">+%1$d%% de multip. EXP</string>
@@ -1647,6 +1683,7 @@
     <string name="notifications_send_test_reminder">Enviar recordatorio de prueba</string>
     <string name="daily_reminder_push_title">¡Tu racha de %1$d días está a punto de terminar!</string>
     <string name="daily_reminder_push_body">Aún no has reclamado la recompensa diaria de hoy. ¡Juega al menos una vez antes que termine el día para no perder tu racha y sus recompensas!</string>
+    <string name="profile_daily_streak_info">Daily Streak: %1$d · Best: %2$d</string>
     <string name="clan_promote">Ascender</string>
     <string name="clan_demote">Descender</string>
     <string name="clan_stats">Estadísticas del clan</string>
@@ -1739,4 +1776,18 @@
     <string name="guest_play_unavailable">Guest play is not available right now. Log in to play online.</string>
     <string name="guest_slots_full">The server has no free guest slots right now. Try again later or log in.</string>
     <string name="guests_not_allowed_in_room">This room does not allow guests.</string>
+    <string name="chat_translate">Translate</string>
+    <string name="chat_show_original">Show Original</string>
+    <string name="chat_translating">Translating…</string>
+    <string name="chat_translated_from">Translated from %s</string>
+    <string name="chat_translated">Translated</string>
+    <string name="chat_translate_same_language">This message is already in your language.</string>
+    <string name="chat_translate_unavailable">Translation is not available right now. Please try again later.</string>
+    <string name="chat_translate_daily_limit">You have used all of today's translations. Try again tomorrow.</string>
+    <string name="chat_translate_failed">Could not translate this message.</string>
+    <string name="chat_translate_costs">Translating this message costs %s voidstones. Tap Translate again to translate it.</string>
+    <string name="chat_translate_price_changed">The price changed: this translation costs %s voidstones now.</string>
+    <string name="transaction_chat_translation">Chat Translation</string>
+    <string name="transaction_mail_translation">Mail Translation</string>
+    <string name="translation_characters">%d characters</string>
 </resources>
