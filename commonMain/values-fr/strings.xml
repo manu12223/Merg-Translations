@@ -5,6 +5,7 @@
     <string name="singleplayer">Solo</string>
     <string name="lan_multiplayer">Multijoueur LAN</string>
     <string name="lan">LAN</string>
+    <string name="main_menu_play_online">Play Online</string>
     <string name="online_multiplayer">Multijoueur en ligne</string>
     <string name="options">Options</string>
     <string name="discord" translatable="false">Discord</string>
@@ -57,6 +58,8 @@
     <string name="language_ukrainian">Українська | Ukrainian</string>
     <string name="fps_cap">FPS Cap</string>
     <string name="fps_cap_unlimited">Unlimited</string>
+    <string name="fps_test">Test</string>
+    <string name="fps_test_blob_count">Blob Count</string>
     <string name="background">Arrière-plan</string>
     <string name="background_black">Noir</string>
     <string name="background_white">Blanc</string>
@@ -786,6 +789,8 @@
     <string name="stat_trick_points_total">Total Trick Points:</string>
     <string name="stat_trick_god_high_score">Trick God High Score:</string>
     <string name="stat_best_trick_combo">Best Trick Combo:</string>
+    <string name="stat_clutches">Clutches:</string>
+    <string name="stat_highest_clutch_combo">Highest Clutch Combo:</string>
 
     <!-- Mail !-->
     <string name="mail">Message</string>
@@ -951,6 +956,7 @@
     <string name="skin_tab_voidstones">voidstones</string>
     <string name="flags">Flags</string>
     <string name="skin_tab_particles">Particles</string>
+    <string name="new_badge">NEW!</string>
     <string name="level_skin_locked_dialog">You must be level %1$d to unlock this skin. You are currently level %2$d.</string>
     <string name="skin_tab_achievement">Achievement</string>
     <string name="achievement_skin_locked_dialog">You must reach %1$d Achievement Points to unlock this skin. You currently have %2$d.</string>
@@ -1354,6 +1360,7 @@
     <string name="player_list_guest">Guest</string>
     <string name="bots">Bots</string>
     <string name="fps" translatable="false">FPS</string>
+    <string name="hz" translatable="false">Hz</string>
     <string name="tps" translatable="false">TPS</string>
     <string name="mspt" translatable="false">MSPT</string>
     <string name="ur" translatable="false">UR</string>
@@ -1630,7 +1637,7 @@
     <string name="ach_title_clean_slate">Clean Slate %1$s</string>
     <string name="ach_desc_clean_slate">Eat all bots in Adventure Stage %1$s.</string>
     <string name="ach_title_full_house">Full House %1$s</string>
-    <string name="ach_desc_full_house">Defeat the Adventure Stage %1$s Boss with 8 players alive.</string>
+    <string name="ach_desc_full_house">Defeat the Adventure Stage %1$s Boss with 7 players alive.</string>
     <string name="net_switched_to_websocket">Switched to Websocket.</string>
     <string name="net_switched_back_to_udp">Switched back to UDP.</string>
     <string name="options_main">Main</string>
@@ -1754,6 +1761,10 @@
     <string name="gold_perk_chat_id_info">Your [ID] in chat is gold while you have Season Pass Gold.</string>
     <string name="gold_perk_chat_id_order">A YouTube, TikTok or Translator [ID] colour comes first: with one of those tags, your [ID] keeps that colour. Gold comes before the Discord Verified colour.</string>
     <string name="gold_perk_profile_tag">%1$s Tag in your Profile</string>
+    <string name="gold_perk_custom_image_512">%1$dx%1$d Custom Image uploads</string>
+    <string name="gold_perk_media_slots">+%1$d Custom Image and Banner slots (%2$d total)</string>
+    <string name="get_season_pass_gold">Get Season Pass Gold</string>
+    <string name="custom_image_shows_small">This image shows as %1$dx%1$d to players because you no longer have Season Pass Gold.</string>
     <string name="iap_already_owned_play">You already have this, so nothing changed. Google Play refunds this purchase automatically within 3 days.</string>
     <string name="iap_already_owned_apple">You already have this, so nothing changed. You can ask Apple for a refund at reportaproblem.apple.com.</string>
     <string name="iap_website_item_checkout_opened">The checkout opened in a new tab. Your purchase is added automatically after payment.</string>
@@ -1790,4 +1801,25 @@
     <string name="transaction_chat_translation">Chat Translation</string>
     <string name="transaction_mail_translation">Mail Translation</string>
     <string name="translation_characters">%d characters</string>
+    <string name="chat_translations_title">Chat Translations</string>
+    <string name="chat_translations_how">Tap Translate on a player's chat message or on a received mail to read it in your game language. Translations are provided by Google.</string>
+    <string name="chat_translations_price_chat">Chat: your first %1$s characters each day are free. Then, up to %2$s characters a day, 1 %5$s per %3$s characters, and after that 1 %5$s per %4$s characters.</string>
+    <string name="chat_translations_price_mail">Mail: 1 %2$s per %1$s characters.</string>
+    <string name="chat_translations_price_repeat">Translating the same text into the same language again within %1$s days is free, so is text already in your language, and does not count towards the global monthly usage quota.</string>
+    <string name="chat_translations_yours">Your Translations</string>
+    <string name="chat_translations_characters">Characters</string>
+    <string name="chat_translations_voidstones_spent">%1$s Spent</string>
+    <string name="chat_translations_today">Today</string>
+    <string name="chat_translations_this_week">This Week</string>
+    <string name="chat_translations_this_month">This Month</string>
+    <string name="chat_translations_everyone">Global monthly usage quota</string>
+    <string name="chat_translations_limit_reached">The global monthly usage quota is used up: translations are available again next month.</string>
+    <string name="chat_auto_translate">Auto Translate</string>
+    <string name="chat_auto_translate_hint">Translates the players' messages on your screen into your game language, at the usual prices. Messages already in your language are free.</string>
+    <string name="chat_auto_translate_limit">Daily spend limit</string>
+    <string name="chat_auto_translate_unavailable">Auto Translate is unavailable because over %1$s of the global monthly quota is used.</string>
+    <string name="chat_auto_translate_paused_day">Auto Translate is paused until tomorrow: today's limit is reached.</string>
+    <string name="chat_auto_translate_paused_voidstones">Auto Translate is paused: not enough voidstones.</string>
+    <string name="chat_translations_privacy">Privacy Policy</string>
+    <string name="chat_translations_google_faq">Google FAQ</string>
 </resources>

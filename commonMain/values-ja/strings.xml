@@ -5,6 +5,7 @@
     <string name="singleplayer">シングルプレイ</string>
     <string name="lan_multiplayer">LANマルチプレイ</string>
     <string name="lan">LAN</string>
+    <string name="main_menu_play_online">Play Online</string>
     <string name="online_multiplayer">オンラインマルチプレイ</string>
     <string name="options">オプション</string>
     <string name="discord" translatable="false">Discord</string>
@@ -57,6 +58,8 @@
     <string name="language_ukrainian">Українська｜ウクライナ語</string>
     <string name="fps_cap">FPSの上限</string>
     <string name="fps_cap_unlimited">無制限</string>
+    <string name="fps_test">Test</string>
+    <string name="fps_test_blob_count">Blob Count</string>
     <string name="background">背景</string>
     <string name="background_black">黒</string>
     <string name="background_white">白</string>
@@ -786,6 +789,8 @@
     <string name="stat_trick_points_total">トリックポイント合計：</string>
     <string name="stat_trick_god_high_score">トリックゴッドで最高得点：</string>
     <string name="stat_best_trick_combo">最高トリックコンボ：</string>
+    <string name="stat_clutches">Clutches:</string>
+    <string name="stat_highest_clutch_combo">Highest Clutch Combo:</string>
 
     <!-- Mail !-->
     <string name="mail">メールボックス</string>
@@ -951,6 +956,7 @@
     <string name="skin_tab_voidstones">ボドスト</string>
     <string name="flags">フラグ</string>
     <string name="skin_tab_particles">パーティクル</string>
+    <string name="new_badge">NEW!</string>
     <string name="level_skin_locked_dialog">このスキンを使用するには、レベル%1$d以上が必要です。現在はレベル%2$dにいます。</string>
     <string name="skin_tab_achievement">達成</string>
     <string name="achievement_skin_locked_dialog">このスキンを使用するには、%1$d達成ポイント以上が必要です。現在は%2$d達成値があります。</string>
@@ -1354,6 +1360,7 @@
     <string name="player_list_guest">ゲスト</string>
     <string name="bots">ボット数</string>
     <string name="fps" translatable="false">FPS</string>
+    <string name="hz" translatable="false">Hz</string>
     <string name="tps" translatable="false">TPS</string>
     <string name="mspt" translatable="false">MSPT</string>
     <string name="ur" translatable="false">UR</string>
@@ -1630,7 +1637,7 @@
     <string name="ach_title_clean_slate">心機一転 %1$s</string>
     <string name="ach_desc_clean_slate">【アドベンチャー】ステージ %1$s でボットをすべて食う。</string>
     <string name="ach_title_full_house">家族全員 %1$s</string>
-    <string name="ach_desc_full_house">【アドベンチャー】生き残っているプレイヤーが8人でステージ %1$s のボスを倒す。</string>
+    <string name="ach_desc_full_house">Defeat the Adventure Stage %1$s Boss with 7 players alive.</string>
     <string name="net_switched_to_websocket">WebSocketに切り替えました。</string>
     <string name="net_switched_back_to_udp">UDPに戻りました。</string>
     <string name="options_main">メイン</string>
@@ -1754,6 +1761,10 @@
     <string name="gold_perk_chat_id_info">シーズンパスGoldが有効な間は、チャット内[ID]はゴールド色になっています。</string>
     <string name="gold_perk_chat_id_order">YouTube、TikTok、翻訳者の[ID]の色は前面に表示されます。Goldの色は『Discordで確認』の前に表示されます。</string>
     <string name="gold_perk_profile_tag">プロフィールタグ %1$s</string>
+    <string name="gold_perk_custom_image_512">%1$dx%1$d Custom Image uploads</string>
+    <string name="gold_perk_media_slots">+%1$d Custom Image and Banner slots (%2$d total)</string>
+    <string name="get_season_pass_gold">Get Season Pass Gold</string>
+    <string name="custom_image_shows_small">This image shows as %1$dx%1$d to players because you no longer have Season Pass Gold.</string>
     <string name="iap_already_owned_play">既にこのアイテムをお持ちです。Google Playが3日以内に自動的に購入代金を返金します。</string>
     <string name="iap_already_owned_apple">既にこのアイテムをお持ちです。Appleに返金を次のURLにアクセスすることでリクエストできます。</string>
     <string name="iap_website_item_checkout_opened">精算が新しいタブで開きました。お支払いの完了後、購入を獲得します。</string>
@@ -1790,4 +1801,25 @@
     <string name="transaction_chat_translation">Chat Translation</string>
     <string name="transaction_mail_translation">Mail Translation</string>
     <string name="translation_characters">%d characters</string>
+    <string name="chat_translations_title">Chat Translations</string>
+    <string name="chat_translations_how">Tap Translate on a player's chat message or on a received mail to read it in your game language. Translations are provided by Google.</string>
+    <string name="chat_translations_price_chat">Chat: your first %1$s characters each day are free. Then, up to %2$s characters a day, 1 %5$s per %3$s characters, and after that 1 %5$s per %4$s characters.</string>
+    <string name="chat_translations_price_mail">Mail: 1 %2$s per %1$s characters.</string>
+    <string name="chat_translations_price_repeat">Translating the same text into the same language again within %1$s days is free, so is text already in your language, and does not count towards the global monthly usage quota.</string>
+    <string name="chat_translations_yours">Your Translations</string>
+    <string name="chat_translations_characters">Characters</string>
+    <string name="chat_translations_voidstones_spent">%1$s Spent</string>
+    <string name="chat_translations_today">Today</string>
+    <string name="chat_translations_this_week">This Week</string>
+    <string name="chat_translations_this_month">This Month</string>
+    <string name="chat_translations_everyone">Global monthly usage quota</string>
+    <string name="chat_translations_limit_reached">The global monthly usage quota is used up: translations are available again next month.</string>
+    <string name="chat_auto_translate">Auto Translate</string>
+    <string name="chat_auto_translate_hint">Translates the players' messages on your screen into your game language, at the usual prices. Messages already in your language are free.</string>
+    <string name="chat_auto_translate_limit">Daily spend limit</string>
+    <string name="chat_auto_translate_unavailable">Auto Translate is unavailable because over %1$s of the global monthly quota is used.</string>
+    <string name="chat_auto_translate_paused_day">Auto Translate is paused until tomorrow: today's limit is reached.</string>
+    <string name="chat_auto_translate_paused_voidstones">Auto Translate is paused: not enough voidstones.</string>
+    <string name="chat_translations_privacy">Privacy Policy</string>
+    <string name="chat_translations_google_faq">Google FAQ</string>
 </resources>
