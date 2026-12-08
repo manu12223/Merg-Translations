@@ -91,7 +91,7 @@
     <string name="zoom_lens_size">ズームレンズのサイズ</string>
     <string name="direction_arrow">方向矢印を表示</string>
     <string name="border_above_entities">太いボーダーのマップ</string>
-    <string name="item_effect_rings">Item Effects on Blobs</string>
+    <string name="item_effect_rings">ブロブへのアイテムエフェクト</string>
     <string name="map_border_visible">マップボーダーを表示</string>
     <string name="star_background_enabled">背景のスター</string>
     <string name="star_color_white">ホワイトスター</string>
@@ -112,7 +112,7 @@
     <string name="cycle_progressbar">経験値進捗バーテキストをサイクル</string>
     <string name="verbose_in_game_ui">ゲーム内UIの詳細表示</string>
     <string name="announce_tricks">トリックの通知</string>
-    <string name="announce_clutches">Announce Clutches</string>
+    <string name="announce_clutches">CLUTCHの通知</string>
     <string name="jitter_buffer">ジッターバッファー</string>
     <string name="extrapolation">外挿</string>
     <string name="no_interpolation">補間なし</string>
@@ -208,7 +208,7 @@
     <string name="rating_label">ランキング</string>
     <string name="glicko_label">グリッコ</string>
     <string name="unrated">ランクなし</string>
-    <string name="true_rank">True Rank:</string>
+    <string name="true_rank">真のランク：</string>
     <string name="find_opponent">対戦相手を探す</string>
     <string name="leave_matchmaking">マッチメイキングを終了</string>
     <string name="searching_ellipsis">探しています…</string>
@@ -394,10 +394,10 @@
      <string name="season_pass_resets_in_dh">%1$d日 %2$d時間後にリセット</string>
      <string name="season_pass_resets_in_hm">%1$d時間 %2$d分後にリセット</string>
      <string name="season_pass_resets_in_m">%1$d分後にリセット</string>
-     <string name="season_ends_now">Ends now</string>
-     <string name="season_ends_in_dh">Ends in %1$dd %2$dh</string>
-     <string name="season_ends_in_hm">Ends in %1$dh %2$dm</string>
-     <string name="season_ends_in_m">Ends in %1$dm</string>
+     <string name="season_ends_now">終了：今</string>
+     <string name="season_ends_in_dh">終了：%1$d日 %2$d時間</string>
+     <string name="season_ends_in_hm">終了：%1$d時間 %2$d分</string>
+     <string name="season_ends_in_m">終了：%1$d分</string>
 
      <string name="season_pass_history_title">シーズンパスの履歴</string>
      <string name="season_pass_history_cd">履歴</string>
@@ -916,8 +916,8 @@
     <string name="clutch_title_18">OCTADECA CLUTCH!</string>
     <string name="clutch_title_19">NONADECA CLUTCH!</string>
     <string name="clutch_title_20">ICOSA CLUTCH!</string>
-    <string name="clutch_title_n">%1$s× CLUTCH!</string>
-    <string name="clutch_with_xp">%1$s +%2$s XP</string>
+    <string name="clutch_title_n">×%1$s CLUTCH!</string>
+    <string name="clutch_with_xp">%1$s 経験値 ＋%2$s</string>
     <string name="timer_winner">勝者</string>
 
     <!-- Teams !-->
@@ -962,10 +962,10 @@
     <string name="chat">チャット</string>
     <string name="emotes">エモート</string>
     <string name="room_commands">「!help」と入力して使用可能なコマンドを表示</string>
-    <string name="copy_settings_done">This room's settings were copied. You can see them in Create Private Game.</string>
-    <string name="copy_settings_done_chat">This chat room's settings were copied. You can see them in Create Chat Room.</string>
-    <string name="copy_settings_invalid_ignored">Some invalid settings were ignored.</string>
-    <string name="copy_settings_gold_ignored">Some Season Pass Gold only settings were ignored.</string>
+    <string name="copy_settings_done">カスタムルームの設定をコピーしました。コピーされた設定は『カスタムルームの作成』に表示されます。</string>
+    <string name="copy_settings_done_chat">チャットルームの設定をコピーしました。コピーされた設定は『チャットルームの作成』に表示されます。</string>
+    <string name="copy_settings_invalid_ignored">無効な設定は保存されませんでした。</string>
+    <string name="copy_settings_gold_ignored">シーズンパスGoldの設定は保存されませんでした。</string>
     <string name="chat_close">チャットを閉じる</string>
     <string name="chat_channel_public">パブリック</string>
     <string name="clan_sys_joined">「%1$s」さんがクランに参加しました！</string>
@@ -1403,7 +1403,7 @@
     <string name="ban_window_time_left">残り時間</string>
     <string name="ban_window_permanent">永久</string>
     <string name="ban_window_reason">理由</string>
-    <string name="ban_window_ban_id">Ban ID: %1$s</string>
+    <string name="ban_window_ban_id">BAN ID %1$s</string>
     <string name="ok">OK</string>
     <string name="unlock_skin">アンロック</string>
     <string name="database_write_fail">データベースが書き込めませんでした</string>
@@ -1648,7 +1648,7 @@
     <string name="daily_reward_title">デイリーリワード</string>
     <string name="transaction_clan_tier_daily">クランティア %1$s のデイリーリワード</string>
     <string name="transaction_clan_mail_sent">送信クランメール</string>
-    <string name="transaction_clan_donation">Clan Donation</string>
+    <string name="transaction_clan_donation">クラン寄付</string>
     <string name="daily_reward_streak_title">%1$d日連続</string>
     <string name="daily_reward_reward">リワード：</string>
     <string name="daily_reward_xp_multiplier">経験値倍率 ＋%1$d%%</string>
@@ -1681,9 +1681,9 @@
     <string name="notifications_received_clan_mail">受信クランメール</string>
     <string name="notifications_daily_reward_reminders">デイリーリワードの通知</string>
     <string name="notifications_send_test_reminder">テスティング中の通知を送信</string>
-    <string name="daily_reminder_push_title">現在の%1$d日連続はまもなく失われてしまいます！</string>
-    <string name="daily_reminder_push_body">今日も注目を待っているデイリーリワードがあります。日が終わる前に、連続を途切れさせず、リワードを逃さないために、1回プレイしましょう！</string>
-    <string name="profile_daily_streak_info">Daily Streak: %1$d · Best: %2$d</string>
+    <string name="daily_reminder_push_title">現在の%1$d日連続記録はまもなく失われてしまいます！</string>
+    <string name="daily_reminder_push_body">今日も注目を待っているデイリーリワードがあります。日が終わる前に、連続記録を途切れさせず、リワードを逃さないために、1回プレイしましょう！</string>
+    <string name="profile_daily_streak_info">デイリー連続記録：%1$d日・最高連続記録：%2$d日</string>
     <string name="clan_promote">昇格</string>
     <string name="clan_demote">降格</string>
     <string name="clan_stats">クラン統計</string>
@@ -1697,7 +1697,7 @@
     <string name="clan_tier_full">クランティア %1$s</string>
     <string name="clan_tier_upgrade">ティア %1$s にアップグレード</string>
     <string name="clan_tier_upgrade_confirm">クランをティア %2$s に%1$s枚のボイドストーンでアップグレードしますか？</string>
-    <string name="clan_tier_max">最高のティアに上達しました！</string>
+    <string name="clan_tier_max">ティアが最高に上達しました！</string>
     <string name="clan_tier_roles_only">オーナーと共同オーナーとアドミンのみがクランティアをアップグレードできます。</string>
     <string name="clan_tier_clan_xp">クラン経験値</string>
     <string name="clan_tier_clan_voidstones">クランボイドストーン</string>
@@ -1719,7 +1719,7 @@
     <string name="log_export_failed">ログをエキスポートできませんでした：%1$s</string>
     <!-- Shop: Buy Voidstones (Google Play / App Store packs, web: shop.merg.gg) -->
     <string name="buy_voidstones">ボイドストーンの購入</string>
-    <string name="get_voidstones">Get Voidstones</string>
+    <string name="get_voidstones">ボイドストーンゲット</string>
     <string name="iap_bonus">ボーナス ＋%1$s</string>
     <string name="iap_event_bonus">イベントボーナス ＋%1$s</string>
     <string name="iap_event_ends_in">イベント終了までの残り時間 %1$s</string>
@@ -1739,9 +1739,9 @@
     <string name="iap_website_payment_note">shop.merg.gg での支払い</string>
     <string name="iap_store_unavailable">現在はストアにアクセスできません。後で再度お試しください。</string>
     <string name="iap_no_packs">現在は利用可能なボイドストーンパックはありません。</string>
-    <string name="iap_gold_desc">Goldリワードを現在のシーズンにアンロックする</string>
+    <string name="iap_gold_desc">今シーズンのGoldリワードをアンロック1</string>
     <string name="iap_remove_ads_done">現在のアカウントの広告は非表示されています</string>
-    <string name="iap_gold_done">現在のシーズンにシーズンパスGoldがアンロックしています</string>
+    <string name="iap_gold_done">今シーズンのGoldリワードがアンロックしています</string>
     <string name="gold_perk_voidstones">シーズンパスティアからのリワードの合計 %1$s</string>
     <string name="gold_perk_128_splits">スプリット ×128 ルームの作成</string>
     <string name="gold_perk_xp">ゲーム内倍率 ×1.25 %1$s</string>
@@ -1776,18 +1776,18 @@
     <string name="guest_play_unavailable">現在、ゲストでプレイできません。サインインしてオンラインでプレイしてください。</string>
     <string name="guest_slots_full">現在、選択したサーバーに空いているゲストスロットはありません。後で再度お試し、またはサインインしてください。</string>
     <string name="guests_not_allowed_in_room">このルームではゲストでプレイできません。</string>
-    <string name="chat_translate">Translate</string>
-    <string name="chat_show_original">Show Original</string>
-    <string name="chat_translating">Translating…</string>
-    <string name="chat_translated_from">Translated from %s</string>
-    <string name="chat_translated">Translated</string>
-    <string name="chat_translate_same_language">This message is already in your language.</string>
-    <string name="chat_translate_unavailable">Translation is not available right now. Please try again later.</string>
-    <string name="chat_translate_daily_limit">You have used all of today's translations. Try again tomorrow.</string>
-    <string name="chat_translate_failed">Could not translate this message.</string>
-    <string name="chat_translate_costs">Translating this message costs %s voidstones. Tap Translate again to translate it.</string>
-    <string name="chat_translate_price_changed">The price changed: this translation costs %s voidstones now.</string>
-    <string name="transaction_chat_translation">Chat Translation</string>
-    <string name="transaction_mail_translation">Mail Translation</string>
-    <string name="translation_characters">%d characters</string>
+    <string name="chat_translate">翻訳</string>
+    <string name="chat_show_original">原文を表示</string>
+    <string name="chat_translating">翻訳中…</string>
+    <string name="chat_translated_from">%s からの翻訳</string>
+    <string name="chat_translated">翻訳済</string>
+    <string name="chat_translate_same_language">このメッセージはすでに現在の言語に翻訳されています。</string>
+    <string name="chat_translate_unavailable">翻訳サービスは利用停止中です。後で再度お試しください。</string>
+    <string name="chat_translate_daily_limit">今日のすべての翻訳は使用されました。明日またお試しください。</string>
+    <string name="chat_translate_failed">メッセージを翻訳できませんでした。</string>
+    <string name="chat_translate_costs">メッセージ翻訳の価格は%s枚のボイドストーンです。『翻訳』ボタンをタップして確認してください。</string>
+    <string name="chat_translate_price_changed">価格が変更しました。翻訳の価格は現在%s枚のボイドストーンです。</string>
+    <string name="transaction_chat_translation">チャット翻訳</string>
+    <string name="transaction_mail_translation">メール翻訳</string>
+    <string name="translation_characters">%d文字</string>
 </resources>
