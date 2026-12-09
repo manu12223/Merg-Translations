@@ -120,8 +120,8 @@
     <!-- Game/room creation menu-->
     <string name="game_mode">Mode ng Laro</string>
     <string name="select_mode">Piliin ang Mode</string>
-    <string name="minimum_players">Pinakamababang Manlalaro</string>
-    <string name="maximum_players">Pinakamataas na Manlalaro</string>
+    <string name="minimum_players">Pinakamababang bilang ng mga Manlalaro</string>
+    <string name="maximum_players">Pinakamataas na bilang ng mga Manlalaro</string>
     <string name="decrease_time">Bawasan ang Oras</string>
     <string name="increase_time">Dagdagan ang Oras</string>
     <string name="grace_period">Panahon ng Palugit</string>
@@ -183,14 +183,14 @@
     <string name="room_full">Puno na ang Room</string>
     <string name="clan">Angkan</string>
     <string name="friends">Mga Kaibigan</string>
-    <string name="send_friend_request">Magpadala ng Kahilingan sa Kaibigan</string>
+    <string name="send_friend_request">Magpadala ng friend request</string>
     <string name="friend_request_accepted">Magkaibigan na kayo!</string>
-    <string name="send_friend_request_by_id_or_name">Magpadala ng Kahilingan sa Kaibigan gamit ang ID o Pangalan</string>
-    <string name="cancel_friend_request">Kanselahin ang Kahilingan sa Kaibigan</string>
+    <string name="send_friend_request_by_id_or_name">Magpadala ng friend request gamit ang ID o Pangalan</string>
+    <string name="cancel_friend_request">Kanselahin ang friend request</string>
     <string name="remove_friend">Alisin ang Kaibigan</string>
-    <string name="friend_request_sent">Naipadala na ang kahilingan sa kaibigan</string>
-    <string name="friend_requests_received">Mga Kahilingan sa Kaibigan</string>
-    <string name="friend_requests_sent">Mga Naipadalang Kahilingan</string>
+    <string name="friend_request_sent">Naipadala na ang friend request</string>
+    <string name="friend_requests_received">Mga friend requests</string>
+    <string name="friend_requests_sent">Mga Naipadalang friend request</string>
     <string name="no_friends">Wala pang mga kaibigan…</string>
     <string name="remove_friend_title">Alisin ang Kaibigan</string>
     <string name="remove_friend_message">Sigurado ka bang gusto mong alisin si "%1$s" (ID: %2$d) bilang kaibigan?</string>
@@ -248,7 +248,7 @@
     <string name="current_season">Kasalukuyang Season</string>
 
     <!-- Shop -->
-    <string name="shop">Tindahan</string>
+    <string name="shop">Bilihan</string>
     <string name="ticket">Ticket</string>
     <string name="free_voidstones">Libreng Voidstones!</string>
     <string name="free_voidstones_subtitle">Pumili ng isang parisukat at manood ng maikling video ad para kumita ng mga voidstone!</string>
@@ -256,10 +256,10 @@
     <string name="free_voidstones_status">%1$d na lang ⋅ Mag-o-offset sa loob ng %2$s</string>
     <string name="free_voidstones_left">%d na lang</string>
     <string name="free_voidstones_resets_in">Resets in %1$s</string>
-    <string name="free_voidstones_step_pick">Pick a square</string>
-    <string name="free_voidstones_step_watch">Watch an ad</string>
-    <string name="free_voidstones_step_win">Win what is inside</string>
-    <string name="free_voidstones_watch_ad">Watch Ad</string>
+    <string name="free_voidstones_step_pick">Pumili ng isang parisukat</string>
+    <string name="free_voidstones_step_watch">Manood ng ad</string>
+    <string name="free_voidstones_step_win">Kuhain ang gantimpala!</string>
+    <string name="free_voidstones_watch_ad">Manood ng ad</string>
     <string name="free_voidstones_card_title">Free</string>
     <string name="rarity_common">Common</string>
     <string name="rarity_uncommon">Uncommon</string>
@@ -270,17 +270,17 @@
     <string name="redeem_code">I-redeem ang Code</string>
     <!-- Boosters -->
     <string name="boosters">Boosters</string>
-    <string name="booster_permanent_upgrades">Permanent Upgrades</string>
+    <string name="booster_permanent_upgrades">Permanenteng mga upgrades</string>
     <string name="booster_owned">Owned: %1$s</string>
     <!-- Value shown for a booster the player has not bought any level of. -->
     <string name="none">None</string>
     <string name="booster_ad_xp_title">Ad XP Multiplier</string>
-    <string name="booster_ad_xp_desc">Watch a video for a temporary XP boost!</string>
+    <string name="booster_ad_xp_desc">Manood ng bidyo para sa xp boost!</string>
     <string name="booster_stacks_base_xp">Stacks with Base XP</string>
     <string name="booster_ad_voidstone_title">Ad Voidstone Multiplier</string>
     <string name="booster_ad_voidstone_desc">Watch a video for a temporary Voidstone multiplier!</string>
     <string name="booster_watch_ad">Watch Ad</string>
-    <string name="booster_choose_boost">Choose your XP boost</string>
+    <string name="booster_choose_boost">Pumili ng XP boost</string>
     <string name="booster_active">active</string>
     <string name="booster_max">MAX</string>
     <string name="booster_upgrade">Upgrade</string>
@@ -308,7 +308,7 @@
     <string name="reward_name_color_gradient">Kulay ng Pangalan na "Gradient"</string>
     <string name="reward_name_triple_gradient">Triple Gradient ng Pangalan</string>
     <string name="reward_profile_color">Kulay ng Propayl</string>
-    <string name="reward_profile_gradient">Gradient ng Kulay ng Propayl</string>
+    <string name="reward_profile_gradient">Gradient na Kulay ng Propayl</string>
     <string name="reward_profile_triple_gradient">Triple Gradient ng Propayl</string>
     <string name="reward_profile_description_color">Kulay ng Paglalarawan ng Propayl</string>
     <string name="reward_name_font">Font ng Pangalan</string>
@@ -401,11 +401,11 @@
 
      <string name="season_pass_history_title">SEASON PASS HISTORY</string>
      <string name="season_pass_history_cd">History</string>
-     <string name="season_pass_history_empty">No rewards collected yet</string>
+     <string name="season_pass_history_empty">Wala pang gantimpala na nakuha</string>
      <string name="season_pass_history_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_history_stage_paid">Stage %1$d (Paid)</string>
      <string name="season_pass_history_task_daily">Daily Task: %1$s</string>
-     <string name="season_pass_history_task_weekly">Weekly Task: %1$s</string>
+     <string name="season_pass_history_task_weekly">Lingguhang Task: %1$s</string>
      <string name="season_pass_history_task_season">Season Task: %1$s</string>
      <string name="season_pass_history_season_page">Season %1$d</string>
      <string name="season_pass_history_revoked_stage_paid">Stage %1$d (Paid) — revoked</string>
@@ -434,15 +434,15 @@
           event_type at render time. DB `season_tasks.title` stays as
           canonical English fallback (admin can no longer edit it). -->
      <string name="season_task_food_eaten">Eat food</string>
-     <string name="season_task_voidstone_any_eaten">Collect voidstones</string>
-     <string name="season_task_voidstone_regular_eaten">Collect regular voidstones</string>
-     <string name="season_task_voidstone_bronze_eaten">Collect bronze voidstones</string>
+     <string name="season_task_voidstone_any_eaten">Kumolekta ng voidstones</string>
+     <string name="season_task_voidstone_regular_eaten">Kumolekta ng regular na voidstones</string>
+     <string name="season_task_voidstone_bronze_eaten">Kumolekta ng mga tansong voidstones</string>
      <string name="season_task_voidstone_silver_eaten">Collect silver voidstones</string>
-     <string name="season_task_voidstone_gold_eaten">Collect gold voidstones</string>
-     <string name="season_task_voidstone_rainbow_eaten">Collect rainbow voidstones</string>
+     <string name="season_task_voidstone_gold_eaten"></string>Kumolekta ng mga gintong voidstones</string>
+     <string name="season_task_voidstone_rainbow_eaten"></string>Kumolekta ng mga rainbow voidstones</string>
      <string name="season_task_food_and_voidstone_eaten">Collect food and voidstones</string>
-     <string name="season_task_bots_eaten">Eat bots</string>
-     <string name="season_task_players_eaten">Eat players</string>
+     <string name="season_task_bots_eaten">Kumain ng mga bots</string>
+     <string name="season_task_players_eaten">Kumain ng mga players</string>
      <string name="season_task_hole_any_powerup">Use blue / purple / gold hole powerups</string>
      <string name="season_task_hole_blue_powerup">Use blue hole powerups</string>
      <string name="season_task_hole_purple_powerup">Use purple hole powerups</string>
