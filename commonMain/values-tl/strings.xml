@@ -275,11 +275,11 @@
     <!-- Value shown for a booster the player has not bought any level of. -->
     <string name="none">None</string>
     <string name="booster_ad_xp_title">Ad XP Multiplier</string>
-    <string name="booster_ad_xp_desc">Manood ng bidyo para sa xp boost!</string>
+    <string name="booster_ad_xp_desc">Manood ng bidyo para sa temporaryong xp boost!</string>
     <string name="booster_stacks_base_xp">Stacks with Base XP</string>
     <string name="booster_ad_voidstone_title">Ad Voidstone Multiplier</string>
-    <string name="booster_ad_voidstone_desc">Watch a video for a temporary Voidstone multiplier!</string>
-    <string name="booster_watch_ad">Watch Ad</string>
+    <string name="booster_ad_voidstone_desc">Manood ng bidyo para sa temporaryong voidstones multiplier!</string>
+    <string name="booster_watch_ad">Manood ng ad</string>
     <string name="booster_choose_boost">Pumili ng XP boost</string>
     <string name="booster_active">active</string>
     <string name="booster_max">MAX</string>
@@ -331,11 +331,11 @@
     <string name="booster_pet_items_bought">Pets Can Hold Items Upgrade</string>
     <string name="booster_level_short">Lv %1$d</string>
     <string name="profile_name_change_bought">Name change</string>
-    <string name="profile_name_color_bought">Name color unlock</string>
+    <string name="profile_name_color_bought">Pag-unlock sa kulay ng pangalan</string>
     <string name="profile_color_bought">Pag-unlock sa kulay ng propayl</string>
     <string name="profile_color_gradient_bought">Pag-unlock sa gradient ng kulay ng propayl</string>
     <string name="profile_color_gradient_2_bought">Pag-unlock sa gradient ng kulay ng propayl 2</string>
-    <string name="profile_name_font_bought">Name font unlock</string>
+    <string name="profile_name_font_bought">Pag-unlock sa font ng pangalan</string>
     <string name="admin_deduction">Bawas ng Admin</string>
     <string name="giveaway">Premyo sa Giveaway</string>
     <string name="admin_reward_sent">Naipadalang Gantimpala ng Admin</string>
@@ -383,8 +383,8 @@
      <string name="season_bag_last">Huli</string>
 
      <!-- Season Pass UI labels -->
-     <string name="season_pass_tab_daily">DAILY</string>
-     <string name="season_pass_tab_weekly">WEEKLY</string>
+     <string name="season_pass_tab_daily">ARAWAN</string>
+     <string name="season_pass_tab_weekly">LINGGUHAN</string>
      <string name="season_pass_tab_season">SEASON</string>
      <string name="season_pass_done">DONE</string>
      <string name="season_pass_claim">CLAIM</string>
@@ -399,12 +399,12 @@
      <string name="season_ends_in_hm">Ends in %1$dh %2$dm</string>
      <string name="season_ends_in_m">Ends in %1$dm</string>
 
-     <string name="season_pass_history_title">SEASON PASS HISTORY</string>
-     <string name="season_pass_history_cd">History</string>
+     <string name="season_pass_history_title">KASAYSAYAN NG SEASON PASS</string>
+     <string name="season_pass_history_cd">Kasaysayan</string>
      <string name="season_pass_history_empty">Wala pang gantimpala na nakuha</string>
      <string name="season_pass_history_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_history_stage_paid">Stage %1$d (Paid)</string>
-     <string name="season_pass_history_task_daily">Daily Task: %1$s</string>
+     <string name="season_pass_history_task_daily">Task na pang arawan: %1$s</string>
      <string name="season_pass_history_task_weekly">Lingguhang Task: %1$s</string>
      <string name="season_pass_history_task_season">Season Task: %1$s</string>
      <string name="season_pass_history_season_page">Season %1$d</string>
@@ -454,10 +454,10 @@
      <string name="season_task_hole_gold_punishment">Get hit by gold holes</string>
      <string name="season_task_win_competitive">Win competitive games</string>
      <string name="season_task_win_survival">Win survival games</string>
-     <string name="season_task_win_team_survival">Win team survival games</string>
-     <string name="season_task_win_knockout">Win knockout games</string>
-     <string name="season_task_win_soccer">Win soccer games</string>
-     <string name="season_task_soccer_goal_scored">Score soccer goals</string>
+     <string name="season_task_win_team_survival">Manalo sa team survival games</string>
+     <string name="season_task_win_knockout">Manalo sa knockout games</string>
+     <string name="season_task_win_soccer">Manalo sa soccer games</string>
+     <string name="season_task_soccer_goal_scored">Iskor sa soccer goals</string>
      <string name="season_task_split">Split</string>
      <string name="season_task_shoot">Shoot</string>
 
@@ -499,8 +499,8 @@
     <string name="statistics">Istatistika</string>
     <string name="achievements">Mga Achievement</string>
     <string name="delete_account">BURAHIN ANG ACCOUNT</string>
-    <string name="change_profile_name">Change Name</string>
-    <string name="enter_profile_name">Enter Name</string>
+    <string name="change_profile_name">Magpalit ng pangalan</string>
+    <string name="enter_profile_name">Ilagay ang pangalan</string>
     <string name="profile_color">KULAY NG PROPAYL</string>
     <string name="profile_text_color_white">Puting Teksto</string>
     <string name="profile_text_color_black">Itim na Teksto</string>
@@ -609,7 +609,7 @@
     <string name="clan_list">Mga Pampublikong Angkan</string>
     <string name="clan_no_clans">Walang natagpuang mga angkan</string>
     <string name="no_clan">Walang angkan</string>
-    <string name="clan_request_clans">Mga Angkan na Sa Pamamagitan ng Kahilingan Lamang</string>
+    <string name="clan_request_clans">Mga Angkan na sa Pamamagitan ng request lamang</string>
     <string name="clan_my_invites">Aking mga Imbitasyon</string>
     <string name="clan_invite_declined">Tinanggihan ang imbitasyon.</string>
     <string name="clan_joined">Sumali sa angkan!</string>
@@ -686,7 +686,7 @@
     <string name="clan_unkick_confirm">Sigurado ka bang gusto mong i-unkick si "%1$s" (ID: %2$d)?</string>
     <string name="clan_unban_confirm">Sigurado ka bang gusto mong i-unban si "%1$s" (ID: %2$d)?</string>
     <string name="clan_search_hint">Maghanap gamit ang ID o Pangalan</string>
-    <string name="clan_discover">Discover Clans</string>
+    <string name="clan_discover">Maghanap ng mga angkan</string>
     <string name="clan_promote_to_owner">I-promote bilang May-ari</string>
     <string name="clan_transfer_ownership_title">Ilipat ang Pagmamay-ari</string>
     <string name="clan_transfer_ownership_message">Ipi-promote mo si "%1$s" (ID: %2$d) bilang May-ari. Ikaw ay ibababa bilang Kasamang May-ari. Hindi na ito mababawi.\n\nI-type ang ID ng manlalaro upang kumpirmahin:</string>
@@ -827,9 +827,9 @@
     <string name="gamemode_adventure">Pakikipagsapalaran</string>
     <string name="gamemode_soccer">Soccer</string>
     <string name="gamemode_coming_soon">Malapit Na</string>
-    <string name="gamemode_competitive">Competitive</string>
+    <string name="gamemode_competitive">Kumpetitibo</string>
     <string name="gamemode_multimerg">MultiMerg</string>
-    <string name="gamemode_domination">Domination</string>
+    <string name="gamemode_domination">Dominasyon</string>
     <string name="description_domination">Every second you spend as the biggest blob adds to your score, and getting eaten never takes it away. The most time at #1 wins!</string>
     <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
     <string name="gamemode_trick_god">Trick God</string>
@@ -858,10 +858,10 @@
 
     <!-- Adventure mode !-->
     <string name="adventure_stage">Stage</string>
-    <string name="adventure_difficulty_easy">Easy</string>
-    <string name="adventure_difficulty_medium">Medium</string>
-    <string name="adventure_difficulty_hard">Hard</string>
-    <string name="adventure_difficulty_very_hard">Very Hard</string>
+    <string name="adventure_difficulty_easy">Madali</string>
+    <string name="adventure_difficulty_medium">Sakto lang</string>
+    <string name="adventure_difficulty_hard">Mahirap</string>
+    <string name="adventure_difficulty_very_hard">Napaka hirap</string>
     <string name="adventure_difficulty_insane">Insane</string>
     <string name="adventure_difficulty_extreme">Extreme</string>
     <string name="adventure_initializing">Inihahanda…</string>
@@ -1005,7 +1005,7 @@
     <string name="chat_highlight">Highlighted Reply &amp; Mention</string>
     <string name="chat_highlight_desc">Highlights messages that mention you (@ followed by your ID or your name) and replies to your messages.</string>
     <string name="chat_highlight_opacity">Highlighted Opacity</string>
-    <string name="chat_show_system_messages">Show System Messages</string>
+    <string name="chat_show_system_messages">Ipakita ang mga mensahe galing sa sistema</string>
     <string name="chat_show_system_messages_desc">Shows SYSTEM messages in the chat: the room's, your clan's and the game's own. When off they are hidden, and the chat button no longer counts them.</string>
     <string name="chat_show_ids_only">Show IDs Only</string>
     <string name="chat_show_ids_only_desc">Shows only the player ID in front of each message.</string>
