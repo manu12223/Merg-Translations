@@ -134,7 +134,7 @@
     <string name="decrease_elimination_interval">Bawasan ang Pagitan ng Eliminasyon</string>
     <string name="increase_elimination_interval">Taasan ang Pagitan ng Eliminasyon</string>
     <string name="map_size">Sukat ng Mapa</string>
-    <string name="bot_count">Bilang ng Bot</string>
+    <string name="bot_count">Bilang ng mga Bot</string>
     <string name="bot_difficulty">Antas ng Bot</string>
     <string name="decrease_bots">Bawasan ang mga Bot</string>
     <string name="increase_bots">Dagdagan ang mga Bot</string>
