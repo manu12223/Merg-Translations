@@ -415,10 +415,10 @@
      <string name="season_pass_history_revoked_trigger_dispute">Season Pass Gold disputed</string>
      <string name="season_pass_history_revoked_trigger_chargeback">Season Pass Gold chargeback</string>
 
-     <string name="season_pass_missed_title">MISSED REWARDS</string>
+     <string name="season_pass_missed_title">Mga gantimpalang hindi nakuha</string>
      <string name="season_pass_missed_subtitle">Stages you didn't claim in season %1$d</string>
-     <string name="season_pass_missed_empty">No missed rewards from the previous season</string>
-     <string name="season_pass_missed_cd">Missed rewards</string>
+     <string name="season_pass_missed_empty">Walang gantimpalang hindi nakuha para sa nakaraang season</string>
+     <string name="season_pass_missed_cd">Mga gantimpalang hindi nakuha</string>
      <string name="season_pass_missed_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_missed_stage_paid">Stage %1$d (Paid)</string>
     <string name="season_pass_missed_total">Total missed</string>
@@ -437,7 +437,7 @@
      <string name="season_task_voidstone_any_eaten">Kumolekta ng voidstones</string>
      <string name="season_task_voidstone_regular_eaten">Kumolekta ng regular na voidstones</string>
      <string name="season_task_voidstone_bronze_eaten">Kumolekta ng mga tansong voidstones</string>
-     <string name="season_task_voidstone_silver_eaten">Collect silver voidstones</string>
+     <string name="season_task_voidstone_silver_eaten">Kumolekta ng pilak na voidstones</string>
      <string name="season_task_voidstone_gold_eaten"></string>Kumolekta ng mga gintong voidstones</string>
      <string name="season_task_voidstone_rainbow_eaten"></string>Kumolekta ng mga rainbow voidstones</string>
      <string name="season_task_food_and_voidstone_eaten">Collect food and voidstones</string>
@@ -596,7 +596,7 @@
 
     <!-- Search Profile -->
     <string name="search_account">Maghanap ng Account</string>
-    <string name="search_clan">Search Clan</string>
+    <string name="search_clan">Maghanap ng angkan</string>
     <string name="search_account_by_id_or_name">Maghanap ng account gamit ang ID o Pangalan</string>
     <string name="no_account_found">Walang nahanap na account</string>
 
