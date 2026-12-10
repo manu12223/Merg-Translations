@@ -418,7 +418,7 @@
      <string name="season_pass_missed_title">MGA GANTIMPALANG HINDI NAKUHA</string>
      <string name="season_pass_missed_subtitle">Stages you didn't claim in season %1$d</string>
      <string name="season_pass_missed_empty">Walang gantimpalang hindi nakuha para sa nakaraang season</string>
-     <string name="season_pass_missed_cd">Mga gantimpalang hindi nakuha</string>
+     <string name="season_pass_missed_cd">MGA GANTIMPALANG HINDI NAKUHA</string>
      <string name="season_pass_missed_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_missed_stage_paid">Stage %1$d (Paid)</string>
     <string name="season_pass_missed_total">Total missed</string>
