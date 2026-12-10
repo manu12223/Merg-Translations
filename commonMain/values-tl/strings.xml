@@ -76,8 +76,8 @@
     <string name="top_button_position_left">Left</string>
     <string name="top_button_position_right">Right</string>
     <string name="leaderboard_size">Laki ng Leaderboard</string>
-    <string name="sound_effects">Sound Effects</string>
-    <string name="sound_volume">Sound Volume</string>
+    <string name="sound_effects">Mga epekto ng tunog </string>
+    <string name="sound_volume">Dami ng Tunog</string>
     <string name="show_grid">Ipakita ang Grid</string>
     <string name="show_grid_coordinates">Ipakita ang mga Coordinate ng Grid</string>
     <string name="show_coordinate_tint">Ipakita ang Kulay ng Coordinate</string>
@@ -103,7 +103,7 @@
     <string name="text_scale">Text Scale</string>
     <string name="blob_text_header">Blob Text</string>
     <string name="blob_text_ap">Achievement Points (AP)</string>
-    <string name="blob_text_connection">Connection Quality</string>
+    <string name="blob_text_connection">Kalidad ng Koneksyon</string>
     <string name="blob_text_multimerg_number">MultiMerg Blob Number</string>
     <string name="blob_text_size_all">Show on all blobs</string>
     <string name="blob_text_size_all_warning">May negatively impact app performance</string>
@@ -115,7 +115,7 @@
     <string name="announce_clutches">Announce Clutches</string>
     <string name="jitter_buffer">Jitter Buffer</string>
     <string name="extrapolation">Extrapolation</string>
-    <string name="no_interpolation">No Interpolation</string>
+    <string name="no_interpolation">Walang Interpolasyon</string>
 
     <!-- Game/room creation menu-->
     <string name="game_mode">Mode ng Laro</string>
@@ -138,10 +138,10 @@
     <string name="bot_difficulty">Antas ng Bot</string>
     <string name="decrease_bots">Bawasan ang mga Bot</string>
     <string name="increase_bots">Dagdagan ang mga Bot</string>
-    <string name="max_split_pieces">Max Split Pieces</string>
+    <string name="max_split_pieces">Pinakamataas na Hati na mga Piraso</string>
     <string name="max_split_128_gold">128: Season Pass Gold</string>
     <string name="max_split_128_needs_gold">128 split pieces needs Season Pass Gold</string>
-    <string name="adventure_lives">Lives</string>
+    <string name="adventure_lives">Mga buhay</string>
     <string name="adventure_hardcore">Hardcore</string>
     <string name="adventure_lives_4_gold">4: Season Pass Gold</string>
     <string name="adventure_lives_4_needs_gold">4 lives needs Season Pass Gold</string>
@@ -151,7 +151,7 @@
     <string name="force_split_on_blob_size">Force split on blob size</string>
     <string name="custom_shot_size_multiplier">Custom shot size multiplier</string>
     <string name="shot_size_self_feed_hint">>1 for self feed</string>
-    <string name="merge_button">Merge Button</string>
+    <string name="merge_button">Pindotan ng Pagsamahin</string>
     <string name="no_holes">Walang mga Hole</string>
     <string name="circle_map">Bilog na Mapa</string>
     <string name="relax">Mag-relax</string>
@@ -202,18 +202,18 @@
     <string name="friend_request_error_list_full">Puno na ang listahan ng kaibigan</string>
 
     <!-- Competitive (ranked 1v1) -->
-    <string name="competitive">Competitive</string>
-    <string name="competitive_menu">COMPETITIVE</string>
+    <string name="competitive">Kompetitibo</string>
+    <string name="competitive_menu">MAPAGKOMPETISYON</string>
     <string name="competitive_history">Kasaysayan ng Competitive</string>
     <string name="rating_label">Rating</string>
     <string name="glicko_label">Glicko</string>
-    <string name="unrated">Unrated</string>
-    <string name="true_rank">True Rank:</string>
+    <string name="unrated">Walang rating</string>
+    <string name="true_rank">Tunay na Ranggo:</string>
     <string name="find_opponent">MAGHANAP NG KALABAN</string>
     <string name="leave_matchmaking">UMALIS SA MATCHMAKING</string>
     <string name="searching_ellipsis">Nagahanap…</string>
-    <string name="competitive_entering">Entering…</string>
-    <string name="searching_competitive">Searching Competitive</string>
+    <string name="competitive_entering">Pagpasok…</string>
+    <string name="searching_competitive">Naghahanap ng Kompetitibo</string>
     <string name="x_searching_y_playing">%1$s naghahanap · %2$s naglalaro</string>
     <string name="x_searching">%d naghahanap</string>
     <string name="x_playing">%d naglalaro</string>
@@ -223,11 +223,11 @@
     <string name="stat_wins_label">Panalo: </string>
     <string name="stat_draws_label"> · Tabla: </string>
     <string name="stat_losses_label"> · Talo: </string>
-    <string name="stat_winrate_label"> · Win rate: </string>
-    <string name="competitive_stat_wins">Wins</string>
-    <string name="competitive_stat_draws">Draws</string>
-    <string name="competitive_stat_losses">Losses</string>
-    <string name="competitive_stat_win_rate">Win rate</string>
+    <string name="stat_winrate_label"> · Rate ng panalo: </string>
+    <string name="competitive_stat_wins">Mga Panalo</string>
+    <string name="competitive_stat_draws">Mga draw</string>
+    <string name="competitive_stat_losses">Mga Pagkalugi</string>
+    <string name="competitive_stat_win_rate">Rate ng panalo</string>
     <string name="match_starts_in">Magsisimula ang laban sa…</string>
     <string name="comp_matches_played">%1$d/%2$d matches played</string>
     <string name="win_rate_na">N/A</string>
@@ -249,7 +249,7 @@
 
     <!-- Shop -->
     <string name="shop">Tindahan</string>
-    <string name="ticket">Ticket</string>
+    <string name="ticket">Tiket</string>
     <string name="free_voidstones">Libreng Voidstones!</string>
     <string name="free_voidstones_subtitle">Pumili ng isang parisukat at manood ng maikling video ad para kumita ng mga voidstone!</string>
     <string name="free_voidstones_won">Nakatanggap ka ng %d voidstones!</string>
@@ -261,19 +261,19 @@
     <string name="free_voidstones_step_win">Win what is inside</string>
     <string name="free_voidstones_watch_ad">Watch Ad</string>
     <string name="free_voidstones_card_title">Free</string>
-    <string name="rarity_common">Common</string>
-    <string name="rarity_uncommon">Uncommon</string>
-    <string name="rarity_rare">Rare</string>
-    <string name="rarity_epic">Epic</string>
-    <string name="rarity_legendary">Legendary</string>
+    <string name="rarity_common">Karaniwan</string>
+    <string name="rarity_uncommon">Hindi pangkaraniwan</string>
+    <string name="rarity_rare">Bihira</string>
+    <string name="rarity_epic">Epiko</string>
+    <string name="rarity_legendary">Maalamat</string>
     <string name="pick">Kuha</string>
     <string name="redeem_code">I-redeem ang Code</string>
     <!-- Boosters -->
-    <string name="boosters">Boosters</string>
-    <string name="booster_permanent_upgrades">Permanent Upgrades</string>
+    <string name="boosters">Mga Booster</string>
+    <string name="booster_permanent_upgrades">Mga Permanenteng Pag-upgrade</string>
     <string name="booster_owned">Owned: %1$s</string>
     <!-- Value shown for a booster the player has not bought any level of. -->
-    <string name="none">None</string>
+    <string name="none">Wala</string>
     <string name="booster_ad_xp_title">Ad XP Multiplier</string>
     <string name="booster_ad_xp_desc">Watch a video for a temporary XP boost!</string>
     <string name="booster_stacks_base_xp">Stacks with Base XP</string>
