@@ -134,7 +134,7 @@
     <string name="decrease_elimination_interval">Bawasan ang Pagitan ng Eliminasyon</string>
     <string name="increase_elimination_interval">Taasan ang Pagitan ng Eliminasyon</string>
     <string name="map_size">Sukat ng Mapa</string>
-    <string name="bot_count">Bilang ng Bot</string>
+    <string name="bot_count">Parehong Pagbibilang</string>
     <string name="bot_difficulty">Antas ng Bot</string>
     <string name="decrease_bots">Bawasan ang mga Bot</string>
     <string name="increase_bots">Dagdagan ang mga Bot</string>
@@ -186,11 +186,11 @@
     <string name="send_friend_request">Magpadala ng Kahilingan sa Kaibigan</string>
     <string name="friend_request_accepted">Magkaibigan na kayo!</string>
     <string name="send_friend_request_by_id_or_name">Magpadala ng Kahilingan sa Kaibigan gamit ang ID o Pangalan</string>
-    <string name="cancel_friend_request">Kanselahin ang Kahilingan sa Kaibigan</string>
+    <string name="cancel_friend_request">Kanselahin ang Kahilingan ng Kaibigan</string>
     <string name="remove_friend">Alisin ang Kaibigan</string>
     <string name="friend_request_sent">Naipadala na ang kahilingan sa kaibigan</string>
-    <string name="friend_requests_received">Mga Kahilingan sa Kaibigan</string>
-    <string name="friend_requests_sent">Mga Naipadalang Kahilingan</string>
+    <string name="friend_requests_received">mga_kahilingan_ng_kaibigan_na_natanggap</string>
+    <string name="friend_requests_sent">naipadala na ang mga kahilingan sa pakikipagkaibigan</string>
     <string name="no_friends">Wala pang mga kaibigan…</string>
     <string name="remove_friend_title">Alisin ang Kaibigan</string>
     <string name="remove_friend_message">Sigurado ka bang gusto mong alisin si "%1$s" (ID: %2$d) bilang kaibigan?</string>
@@ -248,7 +248,7 @@
     <string name="current_season">Kasalukuyang Season</string>
 
     <!-- Shop -->
-    <string name="shop">Tindahan</string>
+    <string name="shop">tindahan</string>
     <string name="ticket">Ticket</string>
     <string name="free_voidstones">Libreng Voidstones!</string>
     <string name="free_voidstones_subtitle">Pumili ng isang parisukat at manood ng maikling video ad para kumita ng mga voidstone!</string>
@@ -609,7 +609,7 @@
     <string name="clan_list">Mga Pampublikong Angkan</string>
     <string name="clan_no_clans">Walang natagpuang mga angkan</string>
     <string name="no_clan">Walang angkan</string>
-    <string name="clan_request_clans">Mga Angkan na Sa Pamamagitan ng Kahilingan Lamang</string>
+    <string name="clan_request_clans">Mga Kahilingan ng angkan</string>
     <string name="clan_my_invites">Aking mga Imbitasyon</string>
     <string name="clan_invite_declined">Tinanggihan ang imbitasyon.</string>
     <string name="clan_joined">Sumali sa angkan!</string>
