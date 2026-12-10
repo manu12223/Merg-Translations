@@ -438,8 +438,8 @@
      <string name="season_task_voidstone_regular_eaten">Kumolekta ng regular na voidstones</string>
      <string name="season_task_voidstone_bronze_eaten">Kumolekta ng mga tansong voidstones</string>
      <string name="season_task_voidstone_silver_eaten">Kumolekta ng pilak na voidstones</string>
-     <string name="season_task_voidstone_gold_eaten"></string>Kumolekta ng mga gintong voidstones</string>
-     <string name="season_task_voidstone_rainbow_eaten"></string>Kumolekta ng mga rainbow voidstones</string>
+     <string name="season_task_voidstone_gold_eaten">Kumolekta ng mga gintong voidstones</string>
+     <string name="season_task_voidstone_rainbow_eaten">Kumolekta ng mga rainbow voidstones</string>
      <string name="season_task_food_and_voidstone_eaten">Collect food and voidstones</string>
      <string name="season_task_bots_eaten">Kumain ng mga bots</string>
      <string name="season_task_players_eaten">Kumain ng mga players</string>
