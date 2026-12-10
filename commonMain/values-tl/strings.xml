@@ -415,7 +415,7 @@
      <string name="season_pass_history_revoked_trigger_dispute">Season Pass Gold disputed</string>
      <string name="season_pass_history_revoked_trigger_chargeback">Season Pass Gold chargeback</string>
 
-     <string name="season_pass_missed_title">Mga gantimpalang hindi nakuha</string>
+     <string name="season_pass_missed_title">MGA GANTIMPALANG HINDI NAKUHA</string>
      <string name="season_pass_missed_subtitle">Stages you didn't claim in season %1$d</string>
      <string name="season_pass_missed_empty">Walang gantimpalang hindi nakuha para sa nakaraang season</string>
      <string name="season_pass_missed_cd">Mga gantimpalang hindi nakuha</string>
