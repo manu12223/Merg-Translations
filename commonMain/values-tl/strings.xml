@@ -190,7 +190,7 @@
     <string name="remove_friend">Alisin ang Kaibigan</string>
     <string name="friend_request_sent">Naipadala na ang mga Kahilingan sa Pagkakaibigan</string>
     <string name="friend_requests_received">Natanggap ang kahilingan sa Pagiging kaibigan</string>
-    <string name="friend_requests_sent">Mga Naipadalang friend request</string>
+    <string name="friend_requests_sent">Naipadala na ang mga Kahilingan sa Pagkakaibigan</string>
     <string name="no_friends">Wala pang mga kaibigan…</string>
     <string name="remove_friend_title">Alisin ang Kaibigan</string>
     <string name="remove_friend_message">Sigurado ka bang gusto mong alisin si "%1$s" (ID: %2$d) bilang kaibigan?</string>
