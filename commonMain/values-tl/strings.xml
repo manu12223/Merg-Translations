@@ -183,13 +183,13 @@
     <string name="room_full">Puno na ang Room</string>
     <string name="clan">Angkan</string>
     <string name="friends">Mga Kaibigan</string>
-    <string name="send_friend_request">Magpadala ng friend request</string>
+    <string name="send_friend_request">Magpadala ng kahilingan sa kaibigan</string>
     <string name="friend_request_accepted">Magkaibigan na kayo!</string>
-    <string name="send_friend_request_by_id_or_name">Magpadala ng friend request gamit ang ID o Pangalan</string>
-    <string name="cancel_friend_request">Kanselahin ang friend request</string>
+    <string name="send_friend_request_by_id_or_name">Magpadala ng kahilingan maging kaibigan gamit ang ID o Pangalan</string>
+    <string name="cancel_friend_request">Kanselahin ang kahilingang maging kaibigan</string>
     <string name="remove_friend">Alisin ang Kaibigan</string>
-    <string name="friend_request_sent">Naipadala na ang friend request</string>
-    <string name="friend_requests_received">Mga friend requests</string>
+    <string name="friend_request_sent">Naipadala na ang mga Kahilingan sa Pagkakaibigan</string>
+    <string name="friend_requests_received">Natanggap ang kahilingan sa Pagiging kaibigan</string>
     <string name="friend_requests_sent">Mga Naipadalang friend request</string>
     <string name="no_friends">Wala pang mga kaibigan…</string>
     <string name="remove_friend_title">Alisin ang Kaibigan</string>
@@ -248,7 +248,7 @@
     <string name="current_season">Kasalukuyang Season</string>
 
     <!-- Shop -->
-    <string name="shop">Bilihan</string>
+    <string name="shop">Tindahan</string>
     <string name="ticket">Ticket</string>
     <string name="free_voidstones">Libreng Voidstones!</string>
     <string name="free_voidstones_subtitle">Pumili ng isang parisukat at manood ng maikling video ad para kumita ng mga voidstone!</string>
@@ -260,7 +260,7 @@
     <string name="free_voidstones_step_watch">Manood ng ad</string>
     <string name="free_voidstones_step_win">Kuhain ang gantimpala!</string>
     <string name="free_voidstones_watch_ad">Manood ng ad</string>
-    <string name="free_voidstones_card_title">Free</string>
+    <string name="free_voidstones_card_title">Libre</string>
     <string name="rarity_common">Common</string>
     <string name="rarity_uncommon">Uncommon</string>
     <string name="rarity_rare">Rare</string>
@@ -391,13 +391,13 @@
      <string name="season_pass_admin_cd">Admin</string>
      <string name="season_pass_level_short">Lvl %1$d</string>
      <string name="season_pass_resets_now">Resets now</string>
-     <string name="season_pass_resets_in_dh">Resets in %1$dd %2$dh</string>
-     <string name="season_pass_resets_in_hm">Resets in %1$dh %2$dm</string>
-     <string name="season_pass_resets_in_m">Resets in %1$dm</string>
-     <string name="season_ends_now">Ends now</string>
-     <string name="season_ends_in_dh">Ends in %1$dd %2$dh</string>
-     <string name="season_ends_in_hm">Ends in %1$dh %2$dm</string>
-     <string name="season_ends_in_m">Ends in %1$dm</string>
+     <string name="season_pass_resets_in_dh">Magrereset ng %1$dd %2$dh</string>
+     <string name="season_pass_resets_in_hm">Magrereset ng %1$dh %2$dm</string>
+     <string name="season_pass_resets_in_m">Magrereset ng %1$dm</string>
+     <string name="season_ends_now">Magtatapos na ngayon</string>
+     <string name="season_ends_in_dh">Magtatapos ng %1$dd %2$dh</string>
+     <string name="season_ends_in_hm">Magtatapos ng %1$dh %2$dm</string>
+     <string name="season_ends_in_m">Magtatapos ng %1$dm</string>
 
      <string name="season_pass_history_title">KASAYSAYAN NG SEASON PASS</string>
      <string name="season_pass_history_cd">Kasaysayan</string>
@@ -452,7 +452,7 @@
      <string name="season_task_hole_blue_punishment">Get hit by blue holes</string>
      <string name="season_task_hole_purple_punishment">Get hit by purple holes</string>
      <string name="season_task_hole_gold_punishment">Get hit by gold holes</string>
-     <string name="season_task_win_competitive">Win competitive games</string>
+     <string name="season_task_win_competitive">Manalo sa mga kumpetitibong laro</string>
      <string name="season_task_win_survival">Win survival games</string>
      <string name="season_task_win_team_survival">Manalo sa team survival games</string>
      <string name="season_task_win_knockout">Manalo sa knockout games</string>
@@ -609,7 +609,7 @@
     <string name="clan_list">Mga Pampublikong Angkan</string>
     <string name="clan_no_clans">Walang natagpuang mga angkan</string>
     <string name="no_clan">Walang angkan</string>
-    <string name="clan_request_clans">Mga Angkan na sa Pamamagitan ng request lamang</string>
+    <string name="clan_request_clans">Kahilingan ng Angkan</string>
     <string name="clan_my_invites">Aking mga Imbitasyon</string>
     <string name="clan_invite_declined">Tinanggihan ang imbitasyon.</string>
     <string name="clan_joined">Sumali sa angkan!</string>
@@ -631,7 +631,7 @@
     <string name="clan_join_mode_request">Kahilingan Lamang</string>
     <string name="clan_join_mode_private">Pribado</string>
     <string name="clan_join_mode_abandoned">Inabandona</string>
-    <string name="clan_status_full">Full</string>
+    <string name="clan_status_full">Puno</string>
     <string name="clan_pending_requests">Mga Kahilingan sa Pagsali</string>
     <string name="clan_role_owner">May-ari</string>
     <string name="clan_role_co_owner">Kasamang May-ari</string>
@@ -807,11 +807,11 @@
     <string name="mail_sent_success">Ipinadala</string>
     <string name="mail_new_from">New Mail from %1$s</string>
     <string name="mail_no_title">(no title)</string>
-    <string name="clan_mail">Clan Mail</string>
+    <string name="clan_mail">Koreo ng Angkan</string>
     <string name="clan_mail_new_from">New Clan Mail from %1$s</string>
     <string name="clan_mail_push_title">Clan Mail from %1$s</string>
     <string name="clan_mail_recipients">%1$d members</string>
-    <string name="clan_mail_no_members">No other members to mail</string>
+    <string name="clan_mail_no_members">Walang ibang miyembro na ipapadala sa koreo</string>
     <string name="clan_mail_not_allowed">Only the clan owner, co-owners and admins can send Clan Mail</string>
     <string name="clan_mail_price_changed">Your clan changed, so this Clan Mail now costs %1$s voidstones. Tap Send again to send it.</string>
     <string name="mark_unread">Markahan bilang Hindi Nabasa</string>
@@ -994,9 +994,9 @@
     <string name="chat_reply_hint">Type reply…</string>
     <string name="chat_not_connected">Not connected to the server. Your message was not sent.</string>
     <string name="chat_not_delivered">Your message didn't go through. It is back in the chat box.</string>
-    <string name="chat_settings_title">Chat Settings</string>
-    <string name="chat_settings_colors">Colors</string>
-    <string name="chat_settings_texts">Texts</string>
+    <string name="chat_settings_title">Mga Setting ng Chat</string>
+    <string name="chat_settings_colors">Mga kulay</string>
+    <string 
     <string name="chat_settings_layout">Layout</string>
     <string name="chat_bg_opacity">Chat Background Opacity</string>
     <string name="chat_bg_opacity_desc">How solid the chat window is. Lower values show more of the game behind it.</string>
