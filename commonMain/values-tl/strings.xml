@@ -996,7 +996,7 @@
     <string name="chat_not_delivered">Your message didn't go through. It is back in the chat box.</string>
     <string name="chat_settings_title">Mga Setting ng Chat</string>
     <string name="chat_settings_colors">Mga kulay</string>
-    <string 
+    <string name="chat_settings_texts">Texts</string> 
     <string name="chat_settings_layout">Layout</string>
     <string name="chat_bg_opacity">Chat Background Opacity</string>
     <string name="chat_bg_opacity_desc">How solid the chat window is. Lower values show more of the game behind it.</string>
