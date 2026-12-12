@@ -120,8 +120,8 @@
     <!-- Game/room creation menu-->
     <string name="game_mode">Mode ng Laro</string>
     <string name="select_mode">Piliin ang Mode</string>
-    <string name="minimum_players">Pinakamababang Manlalaro</string>
-    <string name="maximum_players">Pinakamataas na Manlalaro</string>
+    <string name="minimum_players">Pinakamababang bilang ng mga Manlalaro</string>
+    <string name="maximum_players">Pinakamataas na bilang ng mga Manlalaro</string>
     <string name="decrease_time">Bawasan ang Oras</string>
     <string name="increase_time">Dagdagan ang Oras</string>
     <string name="grace_period">Panahon ng Palugit</string>
@@ -134,7 +134,7 @@
     <string name="decrease_elimination_interval">Bawasan ang Pagitan ng Eliminasyon</string>
     <string name="increase_elimination_interval">Taasan ang Pagitan ng Eliminasyon</string>
     <string name="map_size">Sukat ng Mapa</string>
-    <string name="bot_count">Bilang ng Bot</string>
+    <string name="bot_count">Bilang ng mga Bot</string>
     <string name="bot_difficulty">Antas ng Bot</string>
     <string name="decrease_bots">Bawasan ang mga Bot</string>
     <string name="increase_bots">Dagdagan ang mga Bot</string>
@@ -183,14 +183,14 @@
     <string name="room_full">Puno na ang Room</string>
     <string name="clan">Angkan</string>
     <string name="friends">Mga Kaibigan</string>
-    <string name="send_friend_request">Magpadala ng Kahilingan sa Kaibigan</string>
+    <string name="send_friend_request">Magpadala ng kahilingan sa kaibigan</string>
     <string name="friend_request_accepted">Magkaibigan na kayo!</string>
-    <string name="send_friend_request_by_id_or_name">Magpadala ng Kahilingan sa Kaibigan gamit ang ID o Pangalan</string>
-    <string name="cancel_friend_request">Kanselahin ang Kahilingan sa Kaibigan</string>
+    <string name="send_friend_request_by_id_or_name">Magpadala ng kahilingan maging kaibigan gamit ang ID o Pangalan</string>
+    <string name="cancel_friend_request">Kanselahin ang kahilingang maging kaibigan</string>
     <string name="remove_friend">Alisin ang Kaibigan</string>
-    <string name="friend_request_sent">Naipadala na ang kahilingan sa kaibigan</string>
-    <string name="friend_requests_received">Mga Kahilingan sa Kaibigan</string>
-    <string name="friend_requests_sent">Mga Naipadalang Kahilingan</string>
+    <string name="friend_request_sent">Naipadala na ang mga Kahilingan sa Pagkakaibigan</string>
+    <string name="friend_requests_received">Natanggap ang Kahilingan sa Pagiging Kaibigan</string>
+    <string name="friend_requests_sent">Naipadala na ang mga Kahilingan sa Pagkakaibigan</string>
     <string name="no_friends">Wala pang mga kaibigan…</string>
     <string name="remove_friend_title">Alisin ang Kaibigan</string>
     <string name="remove_friend_message">Sigurado ka bang gusto mong alisin si "%1$s" (ID: %2$d) bilang kaibigan?</string>
@@ -256,11 +256,11 @@
     <string name="free_voidstones_status">%1$d na lang ⋅ Mag-o-offset sa loob ng %2$s</string>
     <string name="free_voidstones_left">%d na lang</string>
     <string name="free_voidstones_resets_in">Resets in %1$s</string>
-    <string name="free_voidstones_step_pick">Pick a square</string>
-    <string name="free_voidstones_step_watch">Watch an ad</string>
-    <string name="free_voidstones_step_win">Win what is inside</string>
-    <string name="free_voidstones_watch_ad">Watch Ad</string>
-    <string name="free_voidstones_card_title">Free</string>
+    <string name="free_voidstones_step_pick">Pumili ng isang parisukat</string>
+    <string name="free_voidstones_step_watch">Manood ng ad</string>
+    <string name="free_voidstones_step_win">Kuhain ang gantimpala!</string>
+    <string name="free_voidstones_watch_ad">Manood ng ad</string>
+    <string name="free_voidstones_card_title">Libre</string>
     <string name="rarity_common">Common</string>
     <string name="rarity_uncommon">Uncommon</string>
     <string name="rarity_rare">Rare</string>
@@ -270,17 +270,17 @@
     <string name="redeem_code">I-redeem ang Code</string>
     <!-- Boosters -->
     <string name="boosters">Boosters</string>
-    <string name="booster_permanent_upgrades">Permanent Upgrades</string>
+    <string name="booster_permanent_upgrades">Permanenteng mga upgrades</string>
     <string name="booster_owned">Owned: %1$s</string>
     <!-- Value shown for a booster the player has not bought any level of. -->
     <string name="none">None</string>
     <string name="booster_ad_xp_title">Ad XP Multiplier</string>
-    <string name="booster_ad_xp_desc">Watch a video for a temporary XP boost!</string>
+    <string name="booster_ad_xp_desc">Manood ng bidyo para sa temporaryong xp boost!</string>
     <string name="booster_stacks_base_xp">Stacks with Base XP</string>
     <string name="booster_ad_voidstone_title">Ad Voidstone Multiplier</string>
-    <string name="booster_ad_voidstone_desc">Watch a video for a temporary Voidstone multiplier!</string>
-    <string name="booster_watch_ad">Watch Ad</string>
-    <string name="booster_choose_boost">Choose your XP boost</string>
+    <string name="booster_ad_voidstone_desc">Manood ng bidyo para sa temporaryong voidstones multiplier!</string>
+    <string name="booster_watch_ad">Manood ng ad</string>
+    <string name="booster_choose_boost">Pumili ng XP boost</string>
     <string name="booster_active">active</string>
     <string name="booster_max">MAX</string>
     <string name="booster_upgrade">Upgrade</string>
@@ -308,7 +308,7 @@
     <string name="reward_name_color_gradient">Kulay ng Pangalan na "Gradient"</string>
     <string name="reward_name_triple_gradient">Triple Gradient ng Pangalan</string>
     <string name="reward_profile_color">Kulay ng Propayl</string>
-    <string name="reward_profile_gradient">Gradient ng Kulay ng Propayl</string>
+    <string name="reward_profile_gradient">Gradient na Kulay ng Propayl</string>
     <string name="reward_profile_triple_gradient">Triple Gradient ng Propayl</string>
     <string name="reward_profile_description_color">Kulay ng Paglalarawan ng Propayl</string>
     <string name="reward_name_font">Font ng Pangalan</string>
@@ -331,11 +331,11 @@
     <string name="booster_pet_items_bought">Pets Can Hold Items Upgrade</string>
     <string name="booster_level_short">Lv %1$d</string>
     <string name="profile_name_change_bought">Name change</string>
-    <string name="profile_name_color_bought">Name color unlock</string>
+    <string name="profile_name_color_bought">Pag-unlock sa kulay ng pangalan</string>
     <string name="profile_color_bought">Pag-unlock sa kulay ng propayl</string>
     <string name="profile_color_gradient_bought">Pag-unlock sa gradient ng kulay ng propayl</string>
     <string name="profile_color_gradient_2_bought">Pag-unlock sa gradient ng kulay ng propayl 2</string>
-    <string name="profile_name_font_bought">Name font unlock</string>
+    <string name="profile_name_font_bought">Pag-unlock sa font ng pangalan</string>
     <string name="admin_deduction">Bawas ng Admin</string>
     <string name="giveaway">Premyo sa Giveaway</string>
     <string name="admin_reward_sent">Naipadalang Gantimpala ng Admin</string>
@@ -383,29 +383,29 @@
      <string name="season_bag_last">Huli</string>
 
      <!-- Season Pass UI labels -->
-     <string name="season_pass_tab_daily">DAILY</string>
-     <string name="season_pass_tab_weekly">WEEKLY</string>
+     <string name="season_pass_tab_daily">ARAWAN</string>
+     <string name="season_pass_tab_weekly">LINGGUHAN</string>
      <string name="season_pass_tab_season">SEASON</string>
      <string name="season_pass_done">DONE</string>
      <string name="season_pass_claim">CLAIM</string>
      <string name="season_pass_admin_cd">Admin</string>
      <string name="season_pass_level_short">Lvl %1$d</string>
      <string name="season_pass_resets_now">Resets now</string>
-     <string name="season_pass_resets_in_dh">Resets in %1$dd %2$dh</string>
-     <string name="season_pass_resets_in_hm">Resets in %1$dh %2$dm</string>
-     <string name="season_pass_resets_in_m">Resets in %1$dm</string>
-     <string name="season_ends_now">Ends now</string>
-     <string name="season_ends_in_dh">Ends in %1$dd %2$dh</string>
-     <string name="season_ends_in_hm">Ends in %1$dh %2$dm</string>
-     <string name="season_ends_in_m">Ends in %1$dm</string>
+     <string name="season_pass_resets_in_dh">Magrereset ng %1$dd %2$dh</string>
+     <string name="season_pass_resets_in_hm">Magrereset ng %1$dh %2$dm</string>
+     <string name="season_pass_resets_in_m">Magrereset ng %1$dm</string>
+     <string name="season_ends_now">Magtatapos na ngayon</string>
+     <string name="season_ends_in_dh">Magtatapos ng %1$dd %2$dh</string>
+     <string name="season_ends_in_hm">Magtatapos ng %1$dh %2$dm</string>
+     <string name="season_ends_in_m">Magtatapos ng %1$dm</string>
 
-     <string name="season_pass_history_title">SEASON PASS HISTORY</string>
-     <string name="season_pass_history_cd">History</string>
-     <string name="season_pass_history_empty">No rewards collected yet</string>
+     <string name="season_pass_history_title">KASAYSAYAN NG SEASON PASS</string>
+     <string name="season_pass_history_cd">Kasaysayan</string>
+     <string name="season_pass_history_empty">Wala pang gantimpala na nakuha</string>
      <string name="season_pass_history_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_history_stage_paid">Stage %1$d (Paid)</string>
-     <string name="season_pass_history_task_daily">Daily Task: %1$s</string>
-     <string name="season_pass_history_task_weekly">Weekly Task: %1$s</string>
+     <string name="season_pass_history_task_daily">Task na pang arawan: %1$s</string>
+     <string name="season_pass_history_task_weekly">Lingguhang Task: %1$s</string>
      <string name="season_pass_history_task_season">Season Task: %1$s</string>
      <string name="season_pass_history_season_page">Season %1$d</string>
      <string name="season_pass_history_revoked_stage_paid">Stage %1$d (Paid) — revoked</string>
@@ -415,10 +415,10 @@
      <string name="season_pass_history_revoked_trigger_dispute">Season Pass Gold disputed</string>
      <string name="season_pass_history_revoked_trigger_chargeback">Season Pass Gold chargeback</string>
 
-     <string name="season_pass_missed_title">MISSED REWARDS</string>
+     <string name="season_pass_missed_title">MGA GANTIMPALANG HINDI NAKUHA</string>
      <string name="season_pass_missed_subtitle">Stages you didn't claim in season %1$d</string>
-     <string name="season_pass_missed_empty">No missed rewards from the previous season</string>
-     <string name="season_pass_missed_cd">Missed rewards</string>
+     <string name="season_pass_missed_empty">Walang gantimpalang hindi nakuha para sa nakaraang season</string>
+     <string name="season_pass_missed_cd">Mga Gantimpalang Hindi Nakuha</string>
      <string name="season_pass_missed_stage_free">Stage %1$d (Free)</string>
      <string name="season_pass_missed_stage_paid">Stage %1$d (Paid)</string>
     <string name="season_pass_missed_total">Total missed</string>
@@ -434,15 +434,15 @@
           event_type at render time. DB `season_tasks.title` stays as
           canonical English fallback (admin can no longer edit it). -->
      <string name="season_task_food_eaten">Eat food</string>
-     <string name="season_task_voidstone_any_eaten">Collect voidstones</string>
-     <string name="season_task_voidstone_regular_eaten">Collect regular voidstones</string>
-     <string name="season_task_voidstone_bronze_eaten">Collect bronze voidstones</string>
-     <string name="season_task_voidstone_silver_eaten">Collect silver voidstones</string>
-     <string name="season_task_voidstone_gold_eaten">Collect gold voidstones</string>
-     <string name="season_task_voidstone_rainbow_eaten">Collect rainbow voidstones</string>
+     <string name="season_task_voidstone_any_eaten">Kumolekta ng voidstones</string>
+     <string name="season_task_voidstone_regular_eaten">Kumolekta ng regular na voidstones</string>
+     <string name="season_task_voidstone_bronze_eaten">Kumolekta ng mga tansong voidstones</string>
+     <string name="season_task_voidstone_silver_eaten">Kumolekta ng pilak na voidstones</string>
+     <string name="season_task_voidstone_gold_eaten">Kumolekta ng mga gintong voidstones</string>
+     <string name="season_task_voidstone_rainbow_eaten">Kumolekta ng mga rainbow voidstones</string>
      <string name="season_task_food_and_voidstone_eaten">Collect food and voidstones</string>
-     <string name="season_task_bots_eaten">Eat bots</string>
-     <string name="season_task_players_eaten">Eat players</string>
+     <string name="season_task_bots_eaten">Kumain ng mga bots</string>
+     <string name="season_task_players_eaten">Kumain ng mga players</string>
      <string name="season_task_hole_any_powerup">Use blue / purple / gold hole powerups</string>
      <string name="season_task_hole_blue_powerup">Use blue hole powerups</string>
      <string name="season_task_hole_purple_powerup">Use purple hole powerups</string>
@@ -452,12 +452,12 @@
      <string name="season_task_hole_blue_punishment">Get hit by blue holes</string>
      <string name="season_task_hole_purple_punishment">Get hit by purple holes</string>
      <string name="season_task_hole_gold_punishment">Get hit by gold holes</string>
-     <string name="season_task_win_competitive">Win competitive games</string>
+     <string name="season_task_win_competitive">Manalo sa mga kumpetitibong laro</string>
      <string name="season_task_win_survival">Win survival games</string>
-     <string name="season_task_win_team_survival">Win team survival games</string>
-     <string name="season_task_win_knockout">Win knockout games</string>
-     <string name="season_task_win_soccer">Win soccer games</string>
-     <string name="season_task_soccer_goal_scored">Score soccer goals</string>
+     <string name="season_task_win_team_survival">Manalo sa team survival games</string>
+     <string name="season_task_win_knockout">Manalo sa knockout games</string>
+     <string name="season_task_win_soccer">Manalo sa soccer games</string>
+     <string name="season_task_soccer_goal_scored">Iskor sa soccer goals</string>
      <string name="season_task_split">Split</string>
      <string name="season_task_shoot">Shoot</string>
 
@@ -499,8 +499,8 @@
     <string name="statistics">Istatistika</string>
     <string name="achievements">Mga Achievement</string>
     <string name="delete_account">BURAHIN ANG ACCOUNT</string>
-    <string name="change_profile_name">Change Name</string>
-    <string name="enter_profile_name">Enter Name</string>
+    <string name="change_profile_name">Magpalit ng pangalan</string>
+    <string name="enter_profile_name">Ilagay ang pangalan</string>
     <string name="profile_color">KULAY NG PROPAYL</string>
     <string name="profile_text_color_white">Puting Teksto</string>
     <string name="profile_text_color_black">Itim na Teksto</string>
@@ -596,7 +596,7 @@
 
     <!-- Search Profile -->
     <string name="search_account">Maghanap ng Account</string>
-    <string name="search_clan">Search Clan</string>
+    <string name="search_clan">Maghanap ng angkan</string>
     <string name="search_account_by_id_or_name">Maghanap ng account gamit ang ID o Pangalan</string>
     <string name="no_account_found">Walang nahanap na account</string>
 
@@ -609,7 +609,7 @@
     <string name="clan_list">Mga Pampublikong Angkan</string>
     <string name="clan_no_clans">Walang natagpuang mga angkan</string>
     <string name="no_clan">Walang angkan</string>
-    <string name="clan_request_clans">Mga Angkan na Sa Pamamagitan ng Kahilingan Lamang</string>
+    <string name="clan_request_clans">Kahilingan ng Angkan</string>
     <string name="clan_my_invites">Aking mga Imbitasyon</string>
     <string name="clan_invite_declined">Tinanggihan ang imbitasyon.</string>
     <string name="clan_joined">Sumali sa angkan!</string>
@@ -631,7 +631,7 @@
     <string name="clan_join_mode_request">Kahilingan Lamang</string>
     <string name="clan_join_mode_private">Pribado</string>
     <string name="clan_join_mode_abandoned">Inabandona</string>
-    <string name="clan_status_full">Full</string>
+    <string name="clan_status_full">Puno</string>
     <string name="clan_pending_requests">Mga Kahilingan sa Pagsali</string>
     <string name="clan_role_owner">May-ari</string>
     <string name="clan_role_co_owner">Kasamang May-ari</string>
@@ -686,7 +686,7 @@
     <string name="clan_unkick_confirm">Sigurado ka bang gusto mong i-unkick si "%1$s" (ID: %2$d)?</string>
     <string name="clan_unban_confirm">Sigurado ka bang gusto mong i-unban si "%1$s" (ID: %2$d)?</string>
     <string name="clan_search_hint">Maghanap gamit ang ID o Pangalan</string>
-    <string name="clan_discover">Discover Clans</string>
+    <string name="clan_discover">Maghanap ng mga angkan</string>
     <string name="clan_promote_to_owner">I-promote bilang May-ari</string>
     <string name="clan_transfer_ownership_title">Ilipat ang Pagmamay-ari</string>
     <string name="clan_transfer_ownership_message">Ipi-promote mo si "%1$s" (ID: %2$d) bilang May-ari. Ikaw ay ibababa bilang Kasamang May-ari. Hindi na ito mababawi.\n\nI-type ang ID ng manlalaro upang kumpirmahin:</string>
@@ -807,11 +807,11 @@
     <string name="mail_sent_success">Ipinadala</string>
     <string name="mail_new_from">New Mail from %1$s</string>
     <string name="mail_no_title">(no title)</string>
-    <string name="clan_mail">Clan Mail</string>
+    <string name="clan_mail">Koreo ng Angkan</string>
     <string name="clan_mail_new_from">New Clan Mail from %1$s</string>
     <string name="clan_mail_push_title">Clan Mail from %1$s</string>
     <string name="clan_mail_recipients">%1$d members</string>
-    <string name="clan_mail_no_members">No other members to mail</string>
+    <string name="clan_mail_no_members">Walang ibang miyembro na ipapadala sa koreo</string>
     <string name="clan_mail_not_allowed">Only the clan owner, co-owners and admins can send Clan Mail</string>
     <string name="clan_mail_price_changed">Your clan changed, so this Clan Mail now costs %1$s voidstones. Tap Send again to send it.</string>
     <string name="mark_unread">Markahan bilang Hindi Nabasa</string>
@@ -827,9 +827,9 @@
     <string name="gamemode_adventure">Pakikipagsapalaran</string>
     <string name="gamemode_soccer">Soccer</string>
     <string name="gamemode_coming_soon">Malapit Na</string>
-    <string name="gamemode_competitive">Competitive</string>
+    <string name="gamemode_competitive">Kumpetitibo</string>
     <string name="gamemode_multimerg">MultiMerg</string>
-    <string name="gamemode_domination">Domination</string>
+    <string name="gamemode_domination">Dominasyon</string>
     <string name="description_domination">Every second you spend as the biggest blob adds to your score, and getting eaten never takes it away. The most time at #1 wins!</string>
     <string name="description_domination_early_end">The round ends early once nobody can catch the leader.</string>
     <string name="gamemode_trick_god">Trick God</string>
@@ -858,10 +858,10 @@
 
     <!-- Adventure mode !-->
     <string name="adventure_stage">Stage</string>
-    <string name="adventure_difficulty_easy">Easy</string>
-    <string name="adventure_difficulty_medium">Medium</string>
-    <string name="adventure_difficulty_hard">Hard</string>
-    <string name="adventure_difficulty_very_hard">Very Hard</string>
+    <string name="adventure_difficulty_easy">Madali</string>
+    <string name="adventure_difficulty_medium">Sakto lang</string>
+    <string name="adventure_difficulty_hard">Mahirap</string>
+    <string name="adventure_difficulty_very_hard">Napaka hirap</string>
     <string name="adventure_difficulty_insane">Insane</string>
     <string name="adventure_difficulty_extreme">Extreme</string>
     <string name="adventure_initializing">Inihahanda…</string>
@@ -994,9 +994,9 @@
     <string name="chat_reply_hint">Type reply…</string>
     <string name="chat_not_connected">Not connected to the server. Your message was not sent.</string>
     <string name="chat_not_delivered">Your message didn't go through. It is back in the chat box.</string>
-    <string name="chat_settings_title">Chat Settings</string>
-    <string name="chat_settings_colors">Colors</string>
-    <string name="chat_settings_texts">Texts</string>
+    <string name="chat_settings_title">Mga Setting ng Chat</string>
+    <string name="chat_settings_colors">Mga kulay</string>
+    <string name="chat_settings_texts">Texts</string> 
     <string name="chat_settings_layout">Layout</string>
     <string name="chat_bg_opacity">Chat Background Opacity</string>
     <string name="chat_bg_opacity_desc">How solid the chat window is. Lower values show more of the game behind it.</string>
@@ -1005,7 +1005,7 @@
     <string name="chat_highlight">Highlighted Reply &amp; Mention</string>
     <string name="chat_highlight_desc">Highlights messages that mention you (@ followed by your ID or your name) and replies to your messages.</string>
     <string name="chat_highlight_opacity">Highlighted Opacity</string>
-    <string name="chat_show_system_messages">Show System Messages</string>
+    <string name="chat_show_system_messages">Ipakita ang mga mensahe galing sa sistema</string>
     <string name="chat_show_system_messages_desc">Shows SYSTEM messages in the chat: the room's, your clan's and the game's own. When off they are hidden, and the chat button no longer counts them.</string>
     <string name="chat_show_ids_only">Show IDs Only</string>
     <string name="chat_show_ids_only_desc">Shows only the player ID in front of each message.</string>
