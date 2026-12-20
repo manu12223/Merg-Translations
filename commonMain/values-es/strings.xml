@@ -416,7 +416,7 @@
      <string name="season_pass_tab_season">TEMPORADA</string>
      <string name="season_pass_done">COMPLETADA</string>
      <string name="season_pass_claim">RECLAMAR</string>
-     <string name="season_pass_claim_all">CLAIM ALL</string>
+     <string name="season_pass_claim_all">RECLAMAR TODO</string>
      <string name="season_pass_admin_cd">Admin</string>
      <string name="season_pass_level_short">Nvl %1$d</string>
      <string name="season_pass_resets_now">Reinicio en</string>

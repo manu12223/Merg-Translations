@@ -416,7 +416,7 @@
      <string name="season_pass_tab_season">SEZON</string>
      <string name="season_pass_done">TAMAMLANDI</string>
      <string name="season_pass_claim">TOPLA</string>
-     <string name="season_pass_claim_all">CLAIM ALL</string>
+     <string name="season_pass_claim_all">HEPSİNİ TOPLA</string>
      <string name="season_pass_admin_cd">Admin</string>
      <string name="season_pass_level_short">Seviye %1$d</string>
      <string name="season_pass_resets_now">Şimdi sıfırlanıyor</string>
