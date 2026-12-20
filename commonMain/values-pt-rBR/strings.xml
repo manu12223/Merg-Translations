@@ -170,7 +170,7 @@
     <string name="play_online">JOGAR ONLINE</string>
     <string name="switch_server">Alterar Servidor</string>
     <string name="mp_switch_server_short">Alterar</string>
-    <string name="mp_room_hidden_tag">(oculta)</string>
+    <string name="mp_room_hidden_tag">(escondida)</string>
     <string name="mp_one_request">1 solicitação</string>
     <string name="mp_x_requests">%1$s solicitações</string>
     <string name="x_players">%s jogadores</string>
