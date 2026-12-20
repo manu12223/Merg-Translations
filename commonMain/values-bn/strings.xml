@@ -202,6 +202,8 @@
     <string name="send_friend_request_by_id_or_name">ID বা নাম দিয়ে বন্ধুত্বের অনুরোধ পাঠান</string>
     <string name="cancel_friend_request">বন্ধুত্বের অনুরোধ বাতিল করুন</string>
     <string name="remove_friend">বন্ধু তালিকা থেকে সরান</string>
+    <string name="favourite_friend">Favourite Friend</string>
+    <string name="unfavourite_friend">Unfavourite Friend</string>
     <string name="friend_request_sent">বন্ধুত্বের অনুরোধ পাঠানো হয়েছে</string>
     <string name="friend_requests_received">বন্ধুত্বের অনুরোধ</string>
     <string name="friend_requests_sent">পাঠানো অনুরোধ</string>
@@ -1592,6 +1594,10 @@
     <string name="achievement_secret_title">Secret Achievement</string>
     <string name="achievement_secret_description">???</string>
     <string name="achievement_streak">Current: %1$s ⋅ Best: %2$s ⋅ Next day in %3$s</string>
+    <string name="achievement_rarity">Unlocked by %1$s of players</string>
+    <string name="achievement_tier_unlocked">Unlocked</string>
+    <string name="achievement_next_tier">Next tier</string>
+    <string name="achievement_rewards_earned">Earned</string>
     <string name="ach_title_big">Big</string>
     <string name="ach_title_huge">Huge</string>
     <string name="ach_title_massive">Massive</string>

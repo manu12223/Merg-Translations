@@ -202,6 +202,8 @@
     <string name="send_friend_request_by_id_or_name">ส่งคำขอเป็นเพื่อนผ่าน ID หรือ ชื่อ</string>
     <string name="cancel_friend_request">ยกเลิกคำขอเป็นเพื่อน</string>
     <string name="remove_friend">ลบเพื่อน</string>
+    <string name="favourite_friend">Favourite Friend</string>
+    <string name="unfavourite_friend">Unfavourite Friend</string>
     <string name="friend_request_sent">ส่งคำขอเป็นเพื่อนแล้ว</string>
     <string name="friend_requests_received">คำขอเป็นเพื่อน</string>
     <string name="friend_requests_sent">คำขอที่ส่งแล้ว</string>
@@ -1592,6 +1594,10 @@
     <string name="achievement_secret_title">Secret Achievement</string>
     <string name="achievement_secret_description">???</string>
     <string name="achievement_streak">Current: %1$s ⋅ Best: %2$s ⋅ Next day in %3$s</string>
+    <string name="achievement_rarity">Unlocked by %1$s of players</string>
+    <string name="achievement_tier_unlocked">Unlocked</string>
+    <string name="achievement_next_tier">Next tier</string>
+    <string name="achievement_rewards_earned">Earned</string>
     <string name="ach_title_big">Big</string>
     <string name="ach_title_huge">Huge</string>
     <string name="ach_title_massive">Massive</string>
