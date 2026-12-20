@@ -416,7 +416,7 @@
      <string name="season_pass_tab_season">СЕЗОН</string>
      <string name="season_pass_done">ГОТОВО</string>
      <string name="season_pass_claim">ЗАБРАТЬ</string>
-     <string name="season_pass_claim_all">CLAIM ALL</string>
+     <string name="season_pass_claim_all">ЗАБРАТЬ ВСЁ</string>
      <string name="season_pass_admin_cd">Админ</string>
      <string name="season_pass_level_short">Ур. %1$d</string>
      <string name="season_pass_resets_now">Сброс прямо сейчас</string>

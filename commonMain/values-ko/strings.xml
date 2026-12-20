@@ -416,7 +416,7 @@
      <string name="season_pass_tab_season">시즌</string>
      <string name="season_pass_done">완료</string>
      <string name="season_pass_claim">받기</string>
-     <string name="season_pass_claim_all">CLAIM ALL</string>
+     <string name="season_pass_claim_all">모두 받기</string>
      <string name="season_pass_admin_cd">Admin</string>
      <string name="season_pass_level_short">Lvl %1$d</string>
      <string name="season_pass_resets_now">Resets now</string>
