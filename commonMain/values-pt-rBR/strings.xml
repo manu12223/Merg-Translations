@@ -1268,8 +1268,8 @@
     <string name="custom_banner_processing">Processando…</string>
     <string name="custom_banner_bought">Envio do Banner Personalizado</string>
     <string name="custom_banner_refund">Reembolso do Banner Personalizado</string>
-    <string name="custom_image_delete_refund">Imagem personalizada removida (metade das voidstones foram reembolsadas)</string>
-    <string name="custom_banner_delete_refund">Banner personalizado removido (metade das voidstones foram reembolsadas)</string>
+    <string name="custom_image_delete_refund">Imagem personalizada removida (metade das voidstones foi reembolsada)</string>
+    <string name="custom_banner_delete_refund">Banner personalizado removido (metade das voidstones foi reembolsada)</string>
     <string name="custom_banner_slot">Banner %1$d</string>
     <string name="custom_banner_no_approved_image">Nenhum banner aprovado no slot %1$d</string>
     <string name="custom_media_title_avatar">Escolher ícone</string>
@@ -1408,7 +1408,7 @@
     <string name="challenge_mode_label">Solicitações de Desafio</string>
     <string name="challenge_mode_save_failed">Não foi possível salvar as configurações atuais de solicitações de desafio</string>
     <string name="privacy_settings">Configurações de Privacidade</string>
-    <string name="privacy_status_needs_server">Você não está conectado(a) ao servidor no momento, portanto, você aparecerá como status offline.</string>
+    <string name="privacy_status_needs_server">Você não está conectado(a) ao servidor no momento e, portanto, você aparecerá como status offline.</string>
     <string name="status_save_failed">Não foi possível salvar seu status</string>
     <string name="transaction_challenge_bet">Apostou em um desafio</string>
     <string name="transaction_challenge_refund">Reembolso da aposta</string>
@@ -1753,7 +1753,7 @@
     <string name="gpu_renderer_fail_colours">Muitos efeitos de cores de uma vez</string>
     <string name="gpu_renderer_fail_labels">Sem espaço para a etiqueta dos blobs</string>
     <string name="gpu_renderer_fail_skin">Skin ainda não suportada</string>
-    <string name="gpu_renderer_fail_surface">A superfície de desenho não está pronto</string>
+    <string name="gpu_renderer_fail_surface">A superfície de desenho não está pronta</string>
     <string name="gpu_renderer_status">Renderizador por GPU</string>
     <string name="gpu_renderer_status_on">ativado</string>
     <string name="gpu_renderer_status_starting">iniciando</string>
