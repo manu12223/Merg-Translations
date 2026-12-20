@@ -202,6 +202,8 @@
     <string name="send_friend_request_by_id_or_name">IDまたは名前で申請を送信する</string>
     <string name="cancel_friend_request">申請をキャンセル</string>
     <string name="remove_friend">フレンドから解除</string>
+    <string name="favourite_friend">Favourite Friend</string>
+    <string name="unfavourite_friend">Unfavourite Friend</string>
     <string name="friend_request_sent">申請送信済み</string>
     <string name="friend_requests_received">受信フレンド申請</string>
     <string name="friend_requests_sent">保留中フレンド申請</string>
@@ -1592,6 +1594,10 @@
     <string name="achievement_secret_title">秘密達成</string>
     <string name="achievement_secret_description">???</string>
     <string name="achievement_streak">現在：%1$s・最高：%2$s・次の日：%3$s</string>
+    <string name="achievement_rarity">Unlocked by %1$s of players</string>
+    <string name="achievement_tier_unlocked">Unlocked</string>
+    <string name="achievement_next_tier">Next tier</string>
+    <string name="achievement_rewards_earned">Earned</string>
     <string name="ach_title_big">大きい</string>
     <string name="ach_title_huge">大きすぎ</string>
     <string name="ach_title_massive">巨大</string>

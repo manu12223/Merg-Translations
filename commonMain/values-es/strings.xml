@@ -202,6 +202,8 @@
     <string name="send_friend_request_by_id_or_name">Enviar con ID o Nombre</string>
     <string name="cancel_friend_request">Cancelar Solicitud de Amistad</string>
     <string name="remove_friend">Eliminar Amigo(a)</string>
+    <string name="favourite_friend">Favourite Friend</string>
+    <string name="unfavourite_friend">Unfavourite Friend</string>
     <string name="friend_request_sent">Solicitud de Amistad Enviada</string>
     <string name="friend_requests_received">Solicitudes de Amistad</string>
     <string name="friend_requests_sent">Solicitudes de Amistad Enviadas</string>
@@ -1592,6 +1594,10 @@
     <string name="achievement_secret_title">Logro Oculto</string>
     <string name="achievement_secret_description">???</string>
     <string name="achievement_streak">Actual: %1$s ⋅ Récord: %2$s ⋅ Siguiente día en %3$s</string>
+    <string name="achievement_rarity">Unlocked by %1$s of players</string>
+    <string name="achievement_tier_unlocked">Unlocked</string>
+    <string name="achievement_next_tier">Next tier</string>
+    <string name="achievement_rewards_earned">Earned</string>
     <string name="ach_title_big">Grande</string>
     <string name="ach_title_huge">Enorme</string>
     <string name="ach_title_massive">Masivo</string>
