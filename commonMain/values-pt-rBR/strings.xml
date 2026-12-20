@@ -1957,7 +1957,7 @@
     <string name="translation_characters">%d caracteres</string>
     <string name="chat_translations_title">Traduções do chat</string>
     <string name="chat_translations_how">Clique em Traduzir na mensagem do chat do(a) jogador(a) ou em uma mensagem de e-mail recebida para lê-la no idioma atual. As traduções são feitas pelo Google.</string>
-    <string name="chat_translations_price_chat">Chat: os %1$s primeiros caracteres por dia são gratuitos. Depois, até %2$s caracteres por dia, 1 %5$s a cada %3$s caracteres e depois 1 %5$s a casa %4$s caracteres.</string>
+    <string name="chat_translations_price_chat">Chat: os %1$s primeiros caracteres por dia são gratuitos. Depois, até %2$s caracteres por dia, 1 %5$s a cada %3$s caracteres e depois 1 %5$s a cada %4$s caracteres.</string>
     <string name="chat_translations_price_mail">E-mail: 1 %2$s a cada %1$s caracteres.</string>
     <string name="chat_translations_price_repeat">Traduzir o mesmo texto no mesmo idioma novamente será gratuito dentro de %1$s dias e o texto já está no idioma e não contará para a cota de uso mensal global.</string>
     <string name="chat_translations_yours">Suas traduções</string>
@@ -1966,7 +1966,7 @@
     <string name="chat_translations_today">Hoje</string>
     <string name="chat_translations_this_week">Esta Semana</string>
     <string name="chat_translations_this_month">Este Mês</string>
-    <string name="chat_translations_everyone">Cota de uso mensal global</string>
+    <string name="chat_translations_everyone">Cota de usos mensais globais</string>
     <string name="chat_translations_limit_reached">A cota de usos mensais globais já foi usada; você poderá usar mais traduções no mês seguinte.</string>
     <string name="chat_auto_translate">Tradução automática</string>
     <string name="chat_auto_translate_hint">Traduz as mensagens dos jogadores no idioma atual do jogo a dados valores. As mensagens que já estiverem no idioma atual serão gratuitas.</string>
@@ -2002,7 +2002,7 @@
     <string name="events_players_count">%1$s jogadores</string>
     <string name="events_server_n">Servidor %1$s</string>
     <string name="events_no_prize_pool">Sem prêmios totais</string>
-    <string name="events_sponsor">Patrocinadora(a)</string>
+    <string name="events_sponsor">Patrocinador(a)</string>
     <string name="events_sponsored_by">Patrocinado por %1$s</string>
     <string name="events_sponsored_by_line">Este evento foi patrocinado por %1$s</string>
     <string name="events_and_more">… e mais %1$s</string>
