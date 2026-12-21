@@ -115,7 +115,7 @@
     <string name="blob_text_quality">テキストの品質</string>
     <string name="blob_text_quality_low">低い</string>
     <string name="blob_text_quality_medium">普通</string>
-    <string name="blob_text_quality_high">高</string>
+    <string name="blob_text_quality_high">高い</string>
     <string name="auto_spectate_killer">自動でキラーを観戦</string>
     <string name="cycle_progressbar">経験値進捗バーテキストをサイクル</string>
     <string name="verbose_in_game_ui">ゲーム内UIの詳細表示</string>
