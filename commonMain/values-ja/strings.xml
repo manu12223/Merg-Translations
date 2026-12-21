@@ -1594,7 +1594,7 @@
     <string name="achievement_secret_title">秘密達成</string>
     <string name="achievement_secret_description">???</string>
     <string name="achievement_streak">現在：%1$s・最高：%2$s・次の日：%3$s</string>
-    <string name="achievement_rarity">プレイヤーの%1%s人がアンロック</string>
+    <string name="achievement_rarity">プレイヤーの%1$s人がアンロック</string>
     <string name="achievement_tier_unlocked">アンロック</string>
     <string name="achievement_next_tier">次のティア</string>
     <string name="achievement_rewards_earned">獲得</string>
