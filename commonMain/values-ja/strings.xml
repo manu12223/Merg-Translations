@@ -218,7 +218,7 @@
     <string name="friend_request_error_list_full">フレンドリストが満員です。</string>
     <string name="friend_request_error_target_list_full">そのプレイヤーのフレンドリストが満員です。</string>
     <string name="add_friend">フレンド追加</string>
-    <string name="friend_slots_used">使用中フレンドスロット %1$s／%2$s</string>
+    <string name="friend_slots_used">使用中フレンドスロット %1$s件／%2$s件</string>
     <string name="friend_meter_friends">フレンド数 %1$s人</string>
     <string name="friend_meter_received">受信 %1$s件</string>
     <string name="friend_meter_sent">保留中 %1$s件</string>
