@@ -1288,11 +1288,11 @@
     <string name="custom_banner_delete_confirm">このバナーを削除してもよろしいですか？これは元に戻せません。</string>
     <string name="custom_image_deleted">画像を削除しました</string>
     <string name="custom_banner_deleted">バナーを削除しました</string>
-    <string name="custom_media_delete_refund">You get back half of what it cost:</string>
-    <string name="custom_image_replace_refund">The image it replaces gives you back half its cost of %1$s voidstones.</string>
-    <string name="custom_banner_replace_refund">The banner it replaces gives you back half its cost of %1$s voidstones.</string>
-    <string name="custom_image_deleted_refund">Image deleted: %1$s voidstones back</string>
-    <string name="custom_banner_deleted_refund">Banner deleted: %1$s voidstones back</string>
+    <string name="custom_media_delete_refund">その画像の購入価格の半分を受け取ります：</string>
+    <string name="custom_image_replace_refund">置き換えている画像から%1$s枚のボイドストーンの半分を受け取ります。</string>
+    <string name="custom_banner_replace_refund">置き換えているバナーから%1$s枚のボイドストーンの半分を受け取ります。</string>
+    <string name="custom_image_deleted_refund">画像を削除しました。%1$s枚のボイドストーンが返金されました。</string>
+    <string name="custom_banner_deleted_refund">バナーを削除しました。%1$s枚のボイドストーンが返金されました。</string>
 
     <!-- Account recovery -->
     <string name="account_recovery">アカウントの復旧</string>
