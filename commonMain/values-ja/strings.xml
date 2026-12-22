@@ -1059,10 +1059,10 @@
     <string name="chat_styled_names_desc">名前がプレイヤーによって選択した色とフォントで表示します。この設定がオフにしている場合は、デフォルトで表示します。</string>
     <string name="chat_text_size">テキストのサイズ</string>
     <string name="chat_text_size_desc">チャットメッセージのテキストサイズの設定です。</string>
-    <string name="chat_height">Chat Height</string>
-    <string name="chat_height_desc">How tall the chat window is, compared to its default height. A taller window fits more messages. The arrow button under the chat makes it taller, or brings it back to the default height.</string>
-    <string name="chat_width">Chat Width</string>
-    <string name="chat_width_desc">How wide the chat window is, compared to its default width. The text and buttons keep their size, so a wider window fits more words on each line.</string>
+    <string name="chat_height">チャットウィンドウ縦幅</string>
+    <string name="chat_height_desc">チャットウィンドウの縦幅設定です。ウィンドウを高くすれば、より多くのメッセージが表示されます。矢印をタップしてウィンドウを高くなるか、デフォルトに戻します。</string>
+    <string name="chat_width">チャットウィンドウ横幅</string>
+    <string name="chat_width_desc">チャットウィンドウの横幅設定です。ウィンドウの幅を広くすれば、より多くの文字や単語が表示されます。</string>
     <string name="chat_bubbles_above_blobs">ブロブの上で吹き出しを表示</string>
     <string name="chat_bubbles_above_blobs_desc">ルームで送ったメッセージも数秒間ブロブの上で吹き出しに表示されます。</string>
     <string name="chat_no_hud">HUDをチャットを開いて非表示</string>
