@@ -1408,7 +1408,7 @@
     <string name="challenge_mode_label">試合への招待設定</string>
     <string name="challenge_mode_save_failed">試合への招待設定を保存できませんでした</string>
     <string name="privacy_settings">プライバシー設定</string>
-    <string name="privacy_status_needs_server">You are not currently connected to a server, so you will appear Offline.</string>
+    <string name="privacy_status_needs_server">サーバーに接続されていないため、オフライン状態になります。</string>
     <string name="status_save_failed">ステータスを保存できませんでした</string>
     <string name="transaction_challenge_bet">賭けのチャレンジ</string>
     <string name="transaction_challenge_refund">賭けのチャレンジの返金</string>
