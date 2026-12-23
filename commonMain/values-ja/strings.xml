@@ -2200,7 +2200,7 @@
     <string name="creator_req_10">誤解を招くタイトルやサムネイル（例えば偽のプレゼント、「無料ボイドストーン」など）は禁止されています。</string>
     <string name="creator_req_11_title">プラットフォームガイドライン：</string>
     <string name="creator_req_11">YouTubeかTikTokコミュニティガイドラインの遵守（年齢制限付き）は必要です。</string>
-    <string name="creator_fine_print">Staff decide which videos are approved, and can take back the voidstones of a video that breaks these rules. Voidstones have no cash value.</string>
+    <string name="creator_fine_print">どの動画がスタッフによって決定されています。ルールに違反している動画のボイドストーンが回収されることもあります。ボイドストーンは金銭的価値はありません。</string>
     <string name="creator_link_title">チャンネルの連携</string>
     <string name="creator_link_why">チャンネルを連携すると、そのチャンネルの正当な所有者であることが証明され、第三者によるなりすまし投稿を防げます。</string>
     <string name="creator_link_step1">コードをコピー：</string>
@@ -2227,13 +2227,13 @@
     <string name="creator_check_android_link">Google Play アプリリンクが説明にいる</string>
     <string name="creator_check_ios_link">App Store アプリリンクが説明にいるw</string>
     <string name="creator_check_paid_promotion">「有料プロモーションが含まれている」設定がオン</string>
-    <string name="creator_check_new">Not sent before</string>
+    <string name="creator_check_new">最近コンテンツ</string>
     <string name="creator_fix_and_check">YouTubeで修正してから、再チェックしてください。</string>
     <string name="creator_store_links">説明に両方のリンクを貼り付けてください：</string>
     <string name="creator_android">Android</string>
     <string name="creator_iphone">iPhone</string>
     <string name="creator_agree">この動画が「登録方法」からの要件を遵守していることを確認します。</string>
-    <string name="creator_send_review">Send for Review</string>
+    <string name="creator_send_review">レビュー用</string>
     <string name="creator_sent">動画を受信しました！まもなくスタッフが動画を確認します。</string>
     <string name="creator_video">動画</string>
     <string name="creator_views">視聴回数</string>
@@ -2255,8 +2255,8 @@
     <string name="creator_rejected_because">拒否理由：%1$s</string>
     <string name="creator_revoked_because">回収理由：%1$s</string>
     <string name="creator_waiting_note">まもなくスタッフが動画を視聴します。動画は承認した場合、再生されるたびにボイドストーンを獲得します。</string>
-    <string name="creator_not_public_note">This video isn't public, so it isn't earning and its voidstones were taken back. Make it public again before %1$s to earn them back.</string>
-    <string name="creator_finished_note">This video's %1$d days are over: what it earned is yours to keep.</string>
+    <string name="creator_not_public_note">動画が非公開にしているため、その動画がボイドストーンを獲得していなくて、ボイドストーンが回収されます。%1$s以内に動画を公開に戻してボイドストーンを獲得し続けてください。</string>
+    <string name="creator_finished_note">動画の%1$d日間の獲得期間が終了しました。獲得したボイドストーンは使用できます。</string>
     <string name="creator_no_history">履歴がありません</string>
     <string name="creator_eligible_on">%1$sから参加できます。</string>
     <string name="creator_error_new_account">参加するには、アカウントは作成から%1$d日が経過している必要があります。</string>
@@ -2266,7 +2266,7 @@
     <string name="creator_error_channel_not_found">チャンネルはみつかりませんでした。</string>
     <string name="creator_error_no_code">確認コードはまだ説明に貼り付けていません。確認コードをYouTubeチャンネルの説明に保存してください。</string>
     <string name="creator_error_taken">チャンネルは別のMergアカウントに連携しています。</string>
-    <string name="creator_error_checks">Some checks didn't pass.</string>
+    <string name="creator_error_checks">いくつかの要件が満たされていません。</string>
     <string name="creator_error_too_many_pending">You already have %1$d videos waiting for review.</string>
     <string name="creator_error_not_configured">クリエイタープログラムは現在できません。</string>
     <string name="creator_error_youtube_down">YouTubeが反応しません。しばらくしてから再度お試しください。</string>
