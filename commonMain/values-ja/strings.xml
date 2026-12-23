@@ -1916,7 +1916,7 @@
     <string name="gold_perk_chat_id_order">YouTube、TikTok、翻訳者の[ID]の色は前面に表示されます。Goldの色は『Discordで確認』の前に表示されます。</string>
     <string name="gold_perk_profile_tag">プロフィールタグ %1$s</string>
     <string name="gold_perk_custom_image_512">カスタム画像のアップロード解像度 %1$dx%1$dp</string>
-    <string name="gold_perk_media_slots">カスタム画像とカスタムバナースロット＋%1$d件（合計%2$d件）</string>
+    <string name="gold_perk_media_slots">カスタム画像とカスタムバナースロット＋%1$d件（総%2$d件）</string>
     <string name="get_season_pass_gold">シーズンパスGoldゲット</string>
     <string name="custom_image_shows_small">シーズンパスGoldが終了したため、この画像は%1$dx%1$dpとして表示されます。</string>
     <string name="iap_already_owned_play">既にこのアイテムをお持ちです。Google Playが3日以内に自動的に購入代金を返金します。</string>
