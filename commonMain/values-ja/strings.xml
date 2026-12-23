@@ -2200,7 +2200,7 @@
     <string name="creator_req_10">誤解を招くタイトルやサムネイル（例えば偽のプレゼント、「無料ボイドストーン」など）は禁止されています。</string>
     <string name="creator_req_11_title">プラットフォームガイドライン：</string>
     <string name="creator_req_11">YouTubeかTikTokコミュニティガイドラインの遵守（年齢制限付き）は必要です。</string>
-    <string name="creator_fine_print">どの動画がスタッフによって決定されています。ルールに違反している動画のボイドストーンが回収されることもあります。ボイドストーンは金銭的価値はありません。</string>
+    <string name="creator_fine_print">どの動画が承認されたことがスタッフによって決定されています。ルールに違反している動画のボイドストーンが回収されることもあります。ボイドストーンは金銭的価値はありません。</string>
     <string name="creator_link_title">チャンネルの連携</string>
     <string name="creator_link_why">チャンネルを連携すると、そのチャンネルの正当な所有者であることが証明され、第三者によるなりすまし投稿を防げます。</string>
     <string name="creator_link_step1">コードをコピー：</string>
