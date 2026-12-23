@@ -257,11 +257,11 @@
     <string name="competitive_stat_losses">敗戦回数</string>
     <string name="competitive_stat_win_rate">勝率</string>
     <string name="competitive_prizes_your_place">今、#%1$sにいます。</string>
-    <string name="match_starts_in">マッチの開始…</string>
+    <string name="match_starts_in">試合開始：</string>
     <string name="comp_matches_played">試合数：%1$d/%2$d</string>
     <string name="win_rate_na">N/A</string>
     <string name="vs_label">VS</string>
-    <string name="ongoing_matches">進行中マッチ</string>
+    <string name="ongoing_matches">進行中試合</string>
     <string name="match_status_starting">開始中</string>
     <string name="match_status_in_progress">進行中</string>
     <string name="match_status_finished">終了</string>
@@ -2042,7 +2042,7 @@
     <string name="events_rounds_played">完了ラウンド：%1$s／%2$s</string>
     <string name="events_you_won">勝利</string>
     <string name="events_no_winner">勝者なし</string>
-    <string name="events_no_results">No rounds were played.</string>
+    <string name="events_no_results">ラウンドはまだプレイされませんでした。</string>
     <string name="events_cancel_event">イベントキャンセル</string>
     <string name="events_cancel_confirm_title">イベントをキャンセルしますか？</string>
     <string name="events_cancel_confirm_message">%1$s will not take place. Players who are interested are told.</string>
@@ -2056,7 +2056,7 @@
     <string name="events_set_prizes">賞金設定</string>
     <string name="events_name_and_time">イベント名と時間</string>
     <string name="events_server">サーバー</string>
-    <string name="events_modes_locked_note">Classic, Teams, MultiMerg and Adventure have no round winner, so they can't be used for events.</string>
+    <string name="events_modes_locked_note">『クラシック』と『チーム』、『MULTIMERG』、『アドベンチャー』モードはイベントに使用できません。</string>
     <string name="events_no_guests_note">ゲストはイベントに参加できません。</string>
     <string name="events_sponsor_hint">プレイヤー名かID</string>
     <string name="events_find">検索</string>
@@ -2074,7 +2074,7 @@
     <string name="events_local_time_note">現地時間の設定です。開始までの残り時間：%1$s。他国のプレイヤーは、それぞれの現地時間で確認します。</string>
     <string name="events_description_optional">説明（任意）</string>
     <string name="events_start_timer">イベント開始タイマー</string>
-    <string name="events_start_timer_hint">The room opens %1$s before the start, frozen and spectate-only, and counts down to Start.</string>
+    <string name="events_start_timer_hint">ルームは開始の%1$s前に観戦のみ開き、開始までのカウントダウンに入ります。</string>
     <string name="events_rest_time">休憩時間</string>
     <string name="events_rest_time_hint">2ラウンド間の休憩時間です。休憩時間中、プレイヤーはラウンドの結果を確認することができます。（10秒〜120秒）</string>
     <string name="events_error_rest">休憩時間は10秒〜120秒である必要があります。</string>
@@ -2094,7 +2094,7 @@
     <string name="events_error_pool">賞金の推定額は%1$s枚を超えてはなりません。</string>
     <string name="events_timer_start">開始</string>
     <string name="events_starts_in_line">イベント開始までの残り時間：%1$s</string>
-    <string name="events_watching_note">You are watching until then.</string>
+    <string name="events_watching_note">開始までは観戦します。</string>
     <string name="events_winner_wins">「%1$s」さんの勝利！</string>
     <string name="events_you_placed_title">位置</string>
     <string name="events_next_in">次：%1$s</string>
