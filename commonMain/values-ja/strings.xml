@@ -2125,7 +2125,7 @@
     <string name="skin_unlock_reach_ap">実績ポイントが%1$sのスキン</string>
     <string name="skin_unlock_hint_level">プレイして経験値を獲得し、レベルアップする。</string>
     <string name="skin_unlock_hint_ap">実績を解除して実績ポイントを獲得する。</string>
-    <string name="skin_unlock_hint_daily">Play once a day to grow your streak. Miss a day and it starts over.</string>
+    <string name="skin_unlock_hint_daily">1日1回プレイして連続記録を伸ばします。1日でも欠けると、連続記録がリセットされます。</string>
     <string name="skin_unlock_hint_no_clan">このティアに到達しているクランを参加する必要があります。</string>
     <string name="skin_unlock_skin">スキンアンロック</string>
     <string name="skin_unlock_flag">フラグスキンをアンロック</string>
@@ -2175,8 +2175,8 @@
     <string name="creator_reason_other">要件を満たしていない</string>
     <string name="creator_intro">Mergコンテンツを作ってボイドストーンを視聴回数で獲得してみましょう。動画送信：スタッフが動画を承認した場合、アップロードから%1$d日後まで、1時間ごとにボイドストーンを獲得します。</string>
     <string name="creator_per_1000_views">1,000回視聴あたり</string>
-    <string name="creator_clawback">If the views go down, or the video is removed, made private or unlisted, the voidstones for those views are taken back, even below zero. After %1$d days, what it earned is yours to keep.</string>
-    <string name="creator_join_rule">Any account at least %1$d days old that isn't banned can take part.</string>
+    <string name="creator_clawback">動画の再生回数が減少したか、削除されて、非公開になっていて、または限定公開になっている場合、その再生回数で獲得したボイドストーンは回収されます。%1$d日後、獲得したボイドストーンは使用できることになります。</string>
+    <string name="creator_join_rule">作成から%1$d日が経過しており、BANされていないアカウントは参加できます。</string>
     <string name="creator_requirements">要件</string>
     <string name="creator_req_1_title">Mergコンテンツ：</string>
     <string name="creator_req_1">コンテンツは、Redpixels Studio社の『Merg』に関するものです。</string>
@@ -2200,7 +2200,7 @@
     <string name="creator_req_10">誤解を招くタイトルやサムネイル（例えば偽のプレゼント、「無料ボイドストーン」など）は禁止されています。</string>
     <string name="creator_req_11_title">プラットフォームガイドライン：</string>
     <string name="creator_req_11">YouTubeかTikTokコミュニティガイドラインの遵守（年齢制限付き）は必要です。</string>
-    <string name="creator_fine_print">どの動画が承認されたことがスタッフによって決定されています。ルールに違反している動画のボイドストーンが回収されることもあります。ボイドストーンは金銭的価値はありません。</string>
+    <string name="creator_fine_print">どの動画が承認されることがスタッフによって決定されています。ルールに違反している動画のボイドストーンが回収されることもあります。ボイドストーンは金銭的価値はありません。</string>
     <string name="creator_link_title">チャンネルの連携</string>
     <string name="creator_link_why">チャンネルを連携すると、そのチャンネルの正当な所有者であることが証明され、第三者によるなりすまし投稿を防げます。</string>
     <string name="creator_link_step1">コードをコピー：</string>
