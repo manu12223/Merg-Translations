@@ -2139,7 +2139,7 @@
     <string name="store_perks_more">さらに%1$s</string>
     <string name="xmas_designed_by">「%1$s」さんによるデザイン</string>
     <!-- Content Creator Program (CreatorScreen.kt, CreatorStore.kt) -->
-    <string name="creator_program">クリエイタープラグラム</string>
+    <string name="creator_program">クリエイタープログラム</string>
     <string name="creator_tab_featured">注目動画</string>
     <string name="creator_tab_mine">自作動画</string>
     <string name="creator_tab_how">登録方法</string>
