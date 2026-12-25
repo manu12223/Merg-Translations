@@ -1555,7 +1555,7 @@
     <string name="support_mail">メール</string>
     <string name="support_discord_channel">サポートチケット</string>
     <string name="additional_settings">その他の設定</string>
-    <string name="additional_settings_on">%d件がオン</string>
+    <string name="additional_settings_on">%d件がON</string>
     <string name="game_mode_change">切替</string>
     <string name="desc_quick_merge">マージ時間なしゲームになります。</string>
     <string name="desc_force_split_on_blob_size">任意のブロブが設定サイズに達すると、ブロブの中央から、発射の勢いなく自動で半分にスプリットします。最大スプリット数に達しているブロブは、スプリットブロブはそのサイズを上限とします。アドベンチャーモードではこの設定は無効です。</string>
