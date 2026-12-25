@@ -483,12 +483,12 @@
      <string name="season_task_hole_blue_punishment">ブルーホールに衝突する</string>
      <string name="season_task_hole_purple_punishment">パープルホールに衝突する</string>
      <string name="season_task_hole_gold_punishment">ゴールドホールに衝突する</string>
-     <string name="season_task_win_competitive">ランクバトルのマッチに勝つ</string>
-     <string name="season_task_win_survival">サバイバルのマッチに勝つ</string>
-     <string name="season_task_win_team_survival">チームサバイバルのマッチに勝つ</string>
-     <string name="season_task_win_knockout">ノックアウトのマッチに勝つ</string>
-     <string name="season_task_win_soccer">サッカーのマッチに勝つ</string>
-     <string name="season_task_soccer_goal_scored">サッカーモードでゴールを決める</string>
+     <string name="season_task_win_competitive">【ランクバトル】マッチに勝つ</string>
+     <string name="season_task_win_survival">【サバイバル】マッチに勝つ</string>
+     <string name="season_task_win_team_survival">【チームサバイバル】マッチに勝つ</string>
+     <string name="season_task_win_knockout">【ノックアウト】マッチに勝つ</string>
+     <string name="season_task_win_soccer">【サッカー】マッチに勝つ</string>
+     <string name="season_task_soccer_goal_scored">【サッカー】ゴールを決める</string>
      <string name="season_task_split">スプリットする</string>
      <string name="season_task_shoot">イジェクトする</string>
 
