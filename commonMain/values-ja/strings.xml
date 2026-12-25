@@ -1820,7 +1820,7 @@
     <string name="daily_streak_stat_freezes">連続フリーズ数</string>
     <string name="daily_streak_today">今日・%1$d日</string>
     <string name="daily_streak_today_done">%1$d日 クリア！</string>
-    <string name="daily_streak_and_one_of">And one of</string>
+    <string name="daily_streak_and_one_of">そのうちの1つは</string>
     <string name="daily_challenge_food">ドットを%1$s個食う</string>
     <string name="daily_challenge_blobs">ブロブを%1$s個食う</string>
     <string name="daily_challenge_adventure">【アドベンチャー】ステージ %1$s 以上をクリアする</string>
