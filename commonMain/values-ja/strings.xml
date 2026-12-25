@@ -1746,7 +1746,7 @@
     <string name="options_experimental">実験的</string>
     <string name="options_force_websocket">WebSocket経由で強制プレイ</string>
     <string name="options_gpu_blob_renderer">ブロブのGPUレンダラー</string>
-    <string name="gpu_renderer_fail">GPUレンダー エラー</string>
+    <string name="gpu_renderer_fail">GPUレンダラーエラー</string>
     <string name="gpu_renderer_fail_start">起動エラー：%1$s GPU</string>
     <string name="gpu_renderer_fail_graphics">グラフィックエラー：%1$s</string>
     <string name="gpu_renderer_fail_pictures">画像の読み込みエラー</string>
