@@ -1959,7 +1959,7 @@
     <string name="chat_translations_how">プレイヤーのチャットメッセージかメールメッセージには、「翻訳」をタップしてアプリの言語に翻訳します。Googleによって翻訳されています。</string>
     <string name="chat_translations_price_chat">チャット：最初の%1$s文字が無料です。その後、最大1日%2$s文字、%3$s文字1%5$s、そして最後に%4$s文字1%5$sです。</string>
     <string name="chat_translations_price_mail">メール：%1$s文字1%2$sです。</string>
-    <string name="chat_translations_price_repeat">%1$s日以内に同じテキストを同じ言語に翻訳することは無料で、グローバル月間翻訳上限にはa数えられません。</string>
+    <string name="chat_translations_price_repeat">%1$s日以内に同じテキストを同じ言語に翻訳することは無料で、グローバル月間翻訳上限にはカウントされません。</string>
     <string name="chat_translations_yours">翻訳</string>
     <string name="chat_translations_characters">文字</string>
     <string name="chat_translations_voidstones_spent">%1$s枚が使用</string>
@@ -2156,10 +2156,10 @@
     <string name="creator_link">連携</string>
     <string name="creator_coming_soon">近日公開</string>
     <string name="creator_subscribers">登録者数 %1$s人</string>
-    <string name="creator_earned_so_far">今獲得</string>
+    <string name="creator_earned_so_far">累計獲得</string>
     <string name="creator_your_videos">自作動画</string>
     <string name="creator_no_videos">アップロードした動画はまだありません。</string>
-    <string name="creator_status_pending">レビューを持っています</string>
+    <string name="creator_status_pending">レビュー待ち</string>
     <string name="creator_status_earning">収益中</string>
     <string name="creator_status_not_public">非公開</string>
     <string name="creator_status_rejected">拒否</string>
@@ -2268,7 +2268,7 @@
     <string name="creator_error_taken">チャンネルは別のMergアカウントに連携しています。</string>
     <string name="creator_error_checks">いくつかの要件が満たされていません。</string>
     <string name="creator_error_too_many_pending">すでにレビュー中の動画が%1$d本あります。</string>
-    <string name="creator_error_not_configured">クリエイタープログラムは現在できません。</string>
+    <string name="creator_error_not_configured">クリエイタープログラムは現在利用できません。</string>
     <string name="creator_error_youtube_down">YouTubeが反応しません。しばらくしてから再度お試しください。</string>
     <string name="creator_error_reviewed">動画はすでに確認されています。</string>
     <string name="transaction_creator_views">クリエイタープログラム：視聴</string>
