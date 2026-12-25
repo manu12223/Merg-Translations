@@ -2031,12 +2031,12 @@
     <string name="events_team_second">2位のチーム</string>
     <string name="events_team_third">3位のチーム</string>
     <string name="events_team_fourth">4位のチーム</string>
-    <string name="events_team_share_note">全員が同じラウンド賞金を獲得します。</string>
+    <string name="events_team_share_note">チーム全員が同じラウンド賞金を獲得します。</string>
     <string name="events_estimated_duration">推定時間</string>
     <string name="events_estimated_prize_pool">推定賞金</string>
     <string name="events_total_paid">総額</string>
     <string name="events_top_winners">上位勝者</string>
-    <string name="events_top_winners_note">このイベントで最も多くのボイドストーンを獲得したプレイヤーです。</string>
+    <string name="events_top_winners_note">このイベントで最も多くのボイドストーンを獲得したプレイヤーのリストです。</string>
     <string name="events_round_winners">ラウンド勝者</string>
     <string name="events_round_winners_note">各ラウンドの勝者と、勝利によるリワードです。</string>
     <string name="events_rounds_played">完了ラウンド：%1$s／%2$s</string>
