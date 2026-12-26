@@ -613,7 +613,7 @@
     <string name="bug_master">バグマスター</string>
 
     <!-- Voidstone Transfer -->
-    <string name="send_voidstones">ボイドストーンを贈る</string>
+    <string name="send_voidstones">ボイドストーン贈与</string>
     <string name="send_voidstones_confirm">「%2$s」さん（ID %3$d）へボイドストーンを%1$s枚贈りますか？</string>
     <string name="send_voidstones_self">自分宛てにボイドストーンを送れません</string>
     <string name="voidstone_gift_from">「%1$s」さん（ID %2$d）からのボイドストーンギフト</string>
@@ -1111,7 +1111,7 @@
     <string name="level">レベル</string>
     <string name="level_number">レベル：%d</string>
     <string name="food">ドット数</string>
-    <string name="voidstones">収集したボイドストーンの数</string>
+    <string name="voidstones">ボイドストーン</string>
     <string name="xp_per_hour">時間あたりの経験値</string>
     <string name="voidstones_per_hour">時間あたりのボイドストーン</string>
     <string name="items">アイテム</string>
