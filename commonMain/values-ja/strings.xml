@@ -26,10 +26,10 @@
     <!-- Options menu !-->
     <string name="language">言語</string>
     <string name="force_system_font">UIへのシステムフォントを強制設定</string>
-    <string name="disable_seasonal_themes">Disable Seasonal Themes</string>
-    <string name="seasonal_theme_current">Current: %1$s</string>
-    <string name="seasonal_theme_christmas">Christmas (Dec 1st-Dec 30th)</string>
-    <string name="seasonal_theme_new_year">New Year (Dec 31st-Jan 7th)</string>
+    <string name="disable_seasonal_themes">シーズンごとのテーマをOFF</string>
+    <string name="seasonal_theme_current">現在：%1$s</string>
+    <string name="seasonal_theme_christmas">クリスマス（12月1日〜30日）</string>
+    <string name="seasonal_theme_new_year">新年（12月31日〜1月7日）</string>
     <string name="language_arabic">العربية｜アラビア語</string>
     <string name="language_azerbaijani">Azərbaycanca｜アゼルバイジャン語</string>
     <string name="language_bengali">বাংলা｜ベンガル語</string>
@@ -132,9 +132,9 @@
     <!-- Game/room creation menu-->
     <string name="game_mode">ゲームモード</string>
     <string name="select_mode">モードの選択</string>
-    <string name="mode_popular">POPULAR</string>
+    <string name="mode_popular">人気</string>
     <string name="minimum_players">最小プレイヤー数</string>
-    <string name="create_room_alone_warning">Playing alone earns you half the XP and Voidstones. Add a bot (set minimum players to ≥2) or invite another player to join to avoid this penalty.</string>
+    <string name="create_room_alone_warning">ソロプレイは半分の経験値とボイドストーンを獲得することになります。ボット（最小プレイヤー数が≥2）を追加するか、別のプレイヤーをルームに招待して普通になります。</string>
     <string name="maximum_players">最大プレイヤー数</string>
     <string name="decrease_time">残り時間を下げる</string>
     <string name="increase_time">残り時間を上げる</string>
@@ -619,7 +619,7 @@
     <string name="bug_master">バグマスター</string>
 
     <!-- Voidstone Transfer -->
-    <string name="send_voidstones">ボイドストーン贈与</string>
+    <string name="send_voidstones">ボイドストーンを贈与</string>
     <string name="send_voidstones_confirm">「%2$s」さん（ID %3$d）へボイドストーンを%1$s枚贈りますか？</string>
     <string name="send_voidstones_self">自分宛てにボイドストーンを送れません</string>
     <string name="voidstone_gift_from">「%1$s」さん（ID %2$d）からのボイドストーンギフト</string>
@@ -660,8 +660,8 @@
     <string name="clan_disband_confirm">クランを解散してもよろしいですか？これは元に戻せません！</string>
     <string name="clan_invite">プレイヤーを招待</string>
     <string name="clan_invite_hint">名前またはIDで招待する</string>
-    <string name="clan_invite_to">Invite to Clan</string>
-    <string name="clan_invite_confirm_message">Invite "%1$s" (ID: %2$d) to %3$s?</string>
+    <string name="clan_invite_to">クランに招待</string>
+    <string name="clan_invite_confirm_message">「%1$s」さん（ID %2$d）を『%3$s』に招待しますか？</string>
     <string name="clan_settings">クラン設定</string>
     <string name="clan_join_mode">クランプライバシー</string>
     <string name="clan_join_mode_open">パブリック</string>
@@ -846,17 +846,17 @@
     <string name="mail_sent_success">送信が完了しました！</string>
     <string name="mail_new_from">「%1$s」さんからの新着メール</string>
     <string name="mail_no_title">（タイトルなし）</string>
-    <string name="mail_select_all">Select All</string>
-    <string name="mail_deselect_all">Deselect All</string>
-    <string name="mail_delete_all_read">Delete All Read</string>
-    <string name="mail_delete_title">Delete Mail</string>
-    <string name="mail_delete_one">Delete this mail? Only your copy is deleted. This cannot be undone.</string>
-    <string name="mail_delete_many">Delete %1$d mails? Only your copies are deleted. This cannot be undone.</string>
-    <string name="mail_delete_read_message">Delete all the mails you have read in Received? Only your copies are deleted. This cannot be undone.</string>
-    <string name="mail_delete_sent_no_refund">You get no voidstones back for sent mail.</string>
-    <string name="mail_deleted">Mail deleted</string>
-    <string name="mail_deleted_many">%1$d mails deleted</string>
-    <string name="mail_delete_no_read">No read mail to delete</string>
+    <string name="mail_select_all">すべて選択</string>
+    <string name="mail_deselect_all">すべて選択解除</string>
+    <string name="mail_delete_all_read">既読をすべて削除</string>
+    <string name="mail_delete_title">メールを削除</string>
+    <string name="mail_delete_one">選択しているメールを削除してもよろしいですか？受信者には削除されません。これは元に戻せません。</string>
+    <string name="mail_delete_many">選択している%1$d件のメールを削除してもよろしいですか？受信者には削除されません。これは元に戻せません。</string>
+    <string name="mail_delete_read_message">既読のメールをすべて削除してもよろしいですか？受信者には削除されません。これは元に戻せません。</string>
+    <string name="mail_delete_sent_no_refund">メール送信に使用したボイドストーンは返金されません。</string>
+    <string name="mail_deleted">メールを削除しました</string>
+    <string name="mail_deleted_many">%1$d件のメールを削除しました</string>
+    <string name="mail_delete_no_read">削除する既読メールはありません</string>
     <string name="clan_mail">クランメール</string>
     <string name="clan_mail_new_from">「%1$s」さんからの新着クランメール</string>
     <string name="clan_mail_push_title">「%1$s」さんからのクランメール</string>
@@ -884,8 +884,8 @@
     <string name="description_domination_early_end">誰もリーダーを捕まえられなかったらラウンドの終了時間が早まる。</string>
     <string name="gamemode_trick_god">トリックゴッド</string>
     <string name="description_trick_god">ブロブを食ってTRICK SPLIT、POP SPLIT、ICE SPLITを得点する。より大きなコンボを狙うためにチェーンを作れ！最も高いスコアを保持しているプレイヤーの勝ち！</string>
-    <string name="gamemode_voidstone_heaven">Voidstone Heaven</string>
-    <string name="description_voidstone_heaven">Three times the voidstones on the map! Eating someone steals the ones they carry. Be alive when time runs out to keep yours: die, and you lose them all. Watch for zones of light with rarer voidstones!</string>
+    <string name="gamemode_voidstone_heaven">ボイドストーンヘブン</string>
+    <string name="description_voidstone_heaven">×3ボイドストーンを獲得できる！ボイドストーンを持っているプレイヤーを食ってボイドストーンを奪い取れ！時間が終わるまで生き残って集めたボイドストーンを獲得せよ！食われたらすべてのボイドストーンを失う。明るいエリアではレアボイドストーンを見つけられる！</string>
     <string name="description_classic">小さなブロブを食って最大のブロブになる。自分より大きなプレイヤーに気をつけよう！</string>
     <string name="description_teams">色ごとにチームに入り、同じチームのプレイヤーは互いに食い合えない。相手チームのプレイヤーを捕まえて、自分のチームを最も大きくせよ！</string>
     <string name="description_survival">リスポーンできるうちに大きくなる。リスポーン可能時間が切れると、最プレイできなくなる。最後まで生き残ったプレイヤーになるか、時間が切れたら最大のブロブになれ！</string>
@@ -905,7 +905,7 @@
     <string name="mode_fact_two_teams">2チーム</string>
     <string name="mode_fact_two_blobs">2ブロブ</string>
     <string name="mode_fact_swap_button">切替ボタン</string>
-    <string name="mode_fact_triple_voidstones">x3 voidstones</string>
+    <string name="mode_fact_triple_voidstones">×3ボイドストーン</string>
     <string name="mode_not_for_events">イベント向けではない</string>
     <string name="mode_x_playing_on">サーバー『%2$s』でのオンラインプレイヤー %1$s人</string>
 
@@ -961,10 +961,10 @@
     <string name="trick_ice_split_title">ICE SPLIT！</string>
     <string name="trick_assist_title">TRICK SPLIT ASSIST！</string>
     <string name="trick_combo">コンボ ×%1$d・%2$s×</string>
-    <string name="heaven_got">You got %1$s</string>
-    <string name="rainbow_hole">Rainbow Hole</string>
-    <string name="heaven_gold_zone">A gold zone is opening!</string>
-    <string name="heaven_rainbow_zone">A rainbow zone is opening!</string>
+    <string name="heaven_got">%1$s個を持っています</string>
+    <string name="rainbow_hole">レインボーホール</string>
+    <string name="heaven_gold_zone">ゴールドエリアが光っている！</string>
+    <string name="heaven_rainbow_zone">レインボーエリアが光っている！</string>
     <string name="clutch_title_1">CLUTCH！</string>
     <string name="clutch_title_2">DOUBLE CLUTCH！</string>
     <string name="clutch_title_3">TRIPLE CLUTCH！</string>
@@ -1594,9 +1594,9 @@
     <string name="desc_allow_guests">サインインしていないプレイヤーはルームに参加できます。ルームオーナーまたはオペレーターはいつでも設定を「!guests」と入力することで変更できます。</string>
     <string name="desc_room_hidden">ルームはカスタムルームリストに表示しなくなります。他のプレイヤーがルームに参加するには、ルーム名の入力が必要です。</string>
     <string name="scored">さんが決めた！</string>
-    <string name="scored_own_goal">%1$s scored an %2$s!</string>
-    <string name="own_goal">own goal</string>
-    <string name="soccer_score_here">Score here!</string>
+    <string name="scored_own_goal">%1$s さんが%2$sを決めた!</string>
+    <string name="own_goal">オウンゴール</string>
+    <string name="soccer_score_here">ゴールに決めろ！</string>
     <!-- Soft hint shown under the raw error in the Disconnected dialog when the drop looks like a lost network connection (not a deliberate server disconnect). Worded as "usually" on purpose - a socket error can't be proven client-vs-server. -->
     <string name="disconnect_reason_network">たいていはインターネット接続（Wi-FiかモバイルデータかVPN）に関する問題です。</string>
     <string name="reconnect_attempt_succeeded">再接続の試行 #%1$d：OK</string>
@@ -1773,28 +1773,28 @@
     <string name="ach_title_escape_artist">Escape Artist</string>
     <string name="ach_title_untouchable">Untouchable</string>
     <string name="ach_title_immortal">Immortal</string>
-    <string name="ach_desc_clutches">Perform %1$s clutches.</string>
-    <string name="ach_title_clutch_combo">Clutch Combo %1$s</string>
-    <string name="ach_desc_clutch_combo">Reach Clutch Combo %1$s.</string>
+    <string name="ach_desc_clutches">CLUTCHを%1$s回得点する。</string>
+    <string name="ach_title_clutch_combo">CLUTCHコンボ %1$s</string>
+    <string name="ach_desc_clutch_combo">CLUTCHコンボを%1$s回達成する。</string>
     <string name="ach_title_pickpocket">Pickpocket</string>
     <string name="ach_title_thief">Thief</string>
     <string name="ach_title_robber">Robber</string>
     <string name="ach_title_mastermind">Mastermind</string>
     <string name="ach_title_heist">Heist of the Century</string>
-    <string name="ach_desc_heaven_steal">Eat a blob worth at least %1$s voidstones in Voidstone Heaven mode.</string>
+    <string name="ach_desc_heaven_steal">【ボイドストーンヘブン】ボイドストーンを%1$s個以上持っているプレイヤーを食う。</string>
     <string name="ach_title_into_the_light">Into the Light</string>
     <string name="ach_title_sunbather">Sunbather</string>
     <string name="ach_title_blessed">Blessed</string>
     <string name="ach_title_heavenly">Heavenly</string>
     <string name="ach_title_ascended">Ascended</string>
-    <string name="ach_desc_heaven_zones">Collect %1$s voidstones inside zones in Voidstone Heaven mode.</string>
+    <string name="ach_desc_heaven_zones">【ボイドストーンヘブン】明るいエリアで%1$s個のボイドストーンを集める。</string>
     <string name="ach_title_all_rounder">All-Rounder %1$s</string>
-    <string name="ach_desc_all_rounder">Win games in %1$s different modes.</string>
+    <string name="ach_desc_all_rounder">%1$sつの異なるゲームモードで試合に勝つ。</string>
     <string name="ach_title_recruiter">Recruiter %1$s</string>
     <string name="ach_desc_recruiter">Invite %1$s friends who complete their first Daily Streak day.</string>
     <string name="ach_desc_recruiter_one">Invite a friend who completes their first Daily Streak day.</string>
-    <string name="ach_title_fallen_angel">Fallen Angel</string>
-    <string name="ach_desc_fallen_angel">Lose at least %1$s voidstones in the last 10 seconds of a Voidstone Heaven round.</string>
+    <string name="ach_title_fallen_angel">天使がいた</string>
+    <string name="ach_desc_fallen_angel">【ボイドストーンヘブン】ラウンドの最後の10秒間ボイドストーンを%1$s個以上失う。</string>
     <string name="net_switched_to_websocket">WebSocketに切り替えました。</string>
     <string name="net_switched_back_to_udp">UDPに戻りました。</string>
     <string name="options_main">メイン</string>
@@ -1802,7 +1802,7 @@
     <string name="options_gameplay">パフォーマンス</string>
     <string name="options_experimental">実験的</string>
     <string name="options_force_websocket">WebSocket経由で強制プレイ</string>
-    <string name="options_force_canvas_renderer">Force Canvas renderer (slow)</string>
+    <string name="options_force_canvas_renderer">画面レンダラーを強制設定（低速）</string>
     <string name="gpu_renderer_fail">GPUレンダラーエラー</string>
     <string name="gpu_renderer_fail_start">起動エラー：%1$s GPU</string>
     <string name="gpu_renderer_fail_graphics">グラフィックエラー：%1$s</string>
@@ -1860,7 +1860,7 @@
     <string name="notifications_received_clan_mail">受信クランメール</string>
     <string name="notifications_daily_reward_reminders">デイリーリワードの通知</string>
     <string name="notifications_send_test_reminder">テスティング中の通知を送信</string>
-    <string name="options_load_old_clan_messages">Load old clan messages</string>
+    <string name="options_load_old_clan_messages">過去のクランメッセージを読み込む</string>
     <string name="daily_reminder_push_title">現在の%1$d日連続記録はまもなく失われてしまいます！</string>
     <string name="daily_reminder_push_body">今日も注目を待っているデイリーリワードがあります。日が終わる前に、連続記録を途切れさせず、リワードを逃さないために、1回プレイしましょう！</string>
     <string name="daily_reminder_push_body_challenges">デイリークエストはまだクリアしていません。日が終わる前にクリアして連続フリーズを伸ばし、獲得したリワードを持っておいましょう！</string>
@@ -1987,7 +1987,7 @@
     <string name="iap_flag_no_ads">広告を非表示</string>
     <string name="play_online_intro">ログインまたは無料で新しいアカウントを作成すると、以下の機能をお楽しみいただけます！</string>
     <string name="play_online_feature_customization">名前やプロフィールのカスタマイズ</string>
-    <string name="play_online_feature_cosmetics">%1$d種の素晴らしいスキン、ペット、パーティクルから選ぶか、カスタムスキンをアップロードする</string>
+    <string name="play_online_feature_cosmetics">%1$d種の素晴らしいスキン、ペット、パーティクルから選ぶか、カスタムスキンのアップロード</string>
     <string name="play_online_feature_social">チャット、メール、フレンド、クラン</string>
     <string name="play_online_feature_ranked">リーダーボード、ランクバトル</string>
     <string name="play_online_feature_progress">進捗状況のライブ更新（レベル、経験値、情報）</string>
