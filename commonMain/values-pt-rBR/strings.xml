@@ -1591,7 +1591,7 @@
     <string name="desc_gold_holes">Os vírus azuis têm uma chance de %1$s%% de aparecerem como dourados e dão 4 vezes mais massa.</string>
     <string name="desc_teleport_holes">Se desativados, aparecerão como vírus azuis.</string>
     <string name="desc_empty">Não aparecerá nenhum ponto ou voidstone (para fins de depuração).</string>
-    <string name="desc_allow_guests">Players who are not logged in can join this room. The room owner and operators can change it later with !guests.</string>
+    <string name="desc_allow_guests">Os jogadores que não estiverem em uma conta poderão entrar na sala. O(A) dono(a) e os operadores da sala poderão alterar esta configuração a qualquer momento digitando !guests.</string>
     <string name="desc_room_hidden">A sua sala não estará visível na lista de salas privadas; os jogadores só entrarão se especificarem o nome exato da sala.</string>
     <string name="scored">marcou gol!</string>
     <string name="scored_own_goal">%1$s marcou um %2$s!</string>
