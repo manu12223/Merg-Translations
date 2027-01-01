@@ -851,7 +851,7 @@
     <string name="mail_delete_all_read">Excluir todas as lidas</string>
     <string name="mail_delete_title">Excluir mensagem</string>
     <string name="mail_delete_one">Excluir esta mensagem? A mensagem será excluída apenas para você. Esta ação é irreversível.</string>
-    <string name="mail_delete_many">Excluir %1$d mensagens? A mensagem será excluída apenas para você. Esta ação é irreversível.</string>
+    <string name="mail_delete_many">Excluir %1$d mensagens? As mensagens serão excluídas apenas para você. Esta ação é irreversível.</string>
     <string name="mail_delete_read_message">Excluir todas as mensagens lidas em Recebidas? As mensagens serão excluídas apenas para você. Esta ação é irreversível.</string>
     <string name="mail_delete_sent_no_refund">Você não receberá voidstones na exclusão das mensagens enviadas.</string>
     <string name="mail_deleted">Mensagem excluída</string>
